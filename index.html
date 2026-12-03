@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film Kuramları – Vize Çalışma Sitesi (RTS316)</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--ink:#1d1b18;--mute:#6b665e;--line:#e4dfd5;--acc:#9b2d20;--acc2:#1f5f5b;--ok:#1f7a45;--bad:#b3261e;--warn:#9a6a00;--chip:#f0ebe0}
+@media(prefers-color-scheme:dark){:root{--bg:#161412;--card:#201d1a;--ink:#f1ece3;--mute:#a49d90;--line:#37322c;--acc:#e0694f;--acc2:#5cc2b9;--ok:#5fcf8a;--bad:#ff8a80;--warn:#e6b84a;--chip:#2b2722}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:14px 16px 6px;max-width:860px;margin:0 auto}
+h1{font-size:20px;margin:0 0 2px}
+.sub{color:var(--mute);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;padding:8px 10px}
+nav button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 12px;margin-right:6px;cursor:pointer}
+nav button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{max-width:860px;margin:0 auto;padding:14px 14px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+h2{font-size:18px;margin:4px 0 10px}h3{font-size:16px;margin:0 0 6px}
+.tag{display:inline-block;font-size:12px;border-radius:10px;padding:1px 8px;background:var(--chip);color:var(--mute);margin-left:6px;white-space:nowrap}
+.t-a{color:var(--ok)}.t-b{color:var(--acc2)}.t-c{color:var(--warn)}.t-x{color:var(--acc)}
+button.b{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px;cursor:pointer}
+button.b.p{background:var(--acc);color:#fff;border-color:var(--acc)}
+button.opt{display:block;width:100%;text-align:left;margin:8px 0}
+button.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--card))}
+button.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,var(--card))}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.fc{min-height:170px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:18px;cursor:pointer;user-select:none}
+.fc small{display:block;color:var(--mute);font-size:12px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px;vertical-align:top;text-align:left}
+th{background:var(--chip)}
+.scroll{overflow-x:auto}
+.bar{height:8px;background:var(--chip);border-radius:6px;overflow:hidden;margin:6px 0 10px}
+.bar i{display:block;height:100%;background:var(--acc2)}
+textarea{width:100%;min-height:110px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:8px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+ul{padding-left:20px;margin:6px 0}
+.tl{border-left:3px solid var(--acc);margin-left:8px;padding-left:14px}
+.tl div{margin-bottom:12px}.tl b{color:var(--acc)}
+.note{font-size:13px;color:var(--mute)}
+label.f{font-size:14px;display:flex;gap:6px;align-items:center}
+.warn{border-color:var(--warn)}
+</style>
+</head>
+<body>
+<header>
+<h1>Film Kuramları – Vize Çalışma Sitesi</h1>
+<div class="sub">RTS316 · yalnızca doğrulanmış notlardan · <span class="tag t-a">✔✔</span> iki kaynak / ders formu <span class="tag t-b">✔</span> dış kaynak <span class="tag t-c">◐</span> genel bilgi / tek okuma <span class="tag t-x">🎯</span> sınavda çıkabilir</div>
+</header>
+<nav id="nav"></nav>
+<main id="app"></main>
+
+<script>
+/* ============ VERİ (tek kaynak: Vize Çalışma Notu) ============ */
+// tag: a=✔✔  b=✔  c=◐
+const TAGS={a:'✔✔',b:'✔',c:'◐'};
+
+const FLASH=[
+["Münsterberg'in kitabı ve yılı?","The Photoplay (1916). Film üzerine ilk psikoloji kitabı; klasik film kuramının ilk ciddi çalışması.","a"],
+["Münsterberg'in mesleği ve film kuramına katkısı?","Psikolog. Bilişsel film kuramının zeminini oluşturdu (insanlar neden film izliyor, sinema izleyicide nasıl algılanıyor).","a"],
+["The Photoplay'in iki ana bölümü?","I. Psikoloji (derinlik ve hareket, dikkat, bellek ve hayal gücü, duygular). II. Estetik.","b"],
+["Münsterberg: sinema neyi aşar, neye uyar?","Dış dünyanın biçimlerini (uzay, zaman, nedensellik) aşar; olayları iç dünyanın biçimlerine (dikkat, bellek, hayal gücü, duygu) uydurur.","b"],
+["Münsterberg'e göre bağımsız görüntülerin anlam kazanması neye bağlı?","Zihne. Bütünün anlamı parçaların toplamından büyüktür; zihin boşlukları doldurur.","c"],
+["Münsterberg ve yakın plan?","Yakın plan zihnin dışarıdaki şeye yoğunlaşmasını (dikkati) artırır; planlar dikkati yönetir.","c"],
+["Balázs'ın kitapları?","Der sichtbare Mensch / Görünen İnsan (1924), Der Geist des Films / Filmin Ruhu (1930), Iskusstvo Kino (1945).","b"],
+["Balázs: mikrofizyonomi nedir?","Yüzün küçük ifade değişimlerinin yakın planla görünür olması. Yakın plan sinemanın ayırt edici aracıdır.","b"],
+["Balázs'a göre görsel kültür?","Görünür olan okunur hale geldi; görüntü sözün yerini aldı, sinema popüler kültürü yakalar.","a"],
+["Balázs sinemayı nasıl görür?","Halk sanatı olarak (halk masallarının ve efsanelerin yerini almış).","c"],
+["Balázs'a göre seyirci nasıl bir rol oynar?","Aktif. Kültürel birikimi ve ön bilgisi önemlidir; filmi yorumlayarak anlamın da yaratıcısı olur.","c"],
+["Arnheim'ın kitabı ve yılı?","Film als Kunst (1932), Türkçesi Sanat Olarak Sinema.","a"],
+["Arnheim'a göre sinemayı sanat yapan şey?","Gerçekteki gibi olmayışı. Sinema gerçeği yansıtamaz, kamera basit bir kaydetme aracı değildir.","a"],
+["Arnheim ve sanatın kaynağı?","Sanat, aracın (malzemenin) özelliklerinden doğar; sanatçı malzemesiyle oynayarak biçim oluşturur.","a"],
+["Arnheim ve ses?","Sese şüpheci ve karşı: sesin gelmesi sinemanın saflığını, estetik homojenliğini bozar. (Kitabın yaklaşık dörtte biri sese ayrılmıştır; 'tamamen karşı' demek abartılı olabilir.)","a"],
+["Arnheim ve montaj?","Montaj sinemanın en önemli kısmıdır; birbirinden alakasız hikâyeler montajla anlam kazanabilir.","a"],
+["Üç erken biçimcinin (Münsterberg, Balázs, Arnheim) ortak noktası?","Psikolojiyle bağları.","a"],
+["Sessiz dönem kuramcıları neden gerçekçiliğe karşı?","Sinemayı basit, mekanik bir araç olarak görmeyi reddettikleri için (biçimciler).","a"],
+["🎯 Avangart film örnekleri?","Mekanik Bale / Ballet mécanique (1924, Fernand Léger, Dudley Murphy) ve Endülüs Köpeği / Un chien andalou (1929, Buñuel, Dalí).","b"],
+["Avangart / deneysel film nedir?","Klasik anlatı geleneğini yeniden değerlendirip anlatısal olmayan biçimleri dener; 1920'lerde Fransa, Almanya, Rusya'da etkindi.","b"],
+["Sovyet montaj kuramcılarının ortak noktası?","Montaj sinemanın doğası ve yaratıcılığının merkezindedir; filmin gerçekliğini kurgu oluşturur.","a"],
+["Sovyet kuramcılar sese neden karşı çıktı?","Sinemayı tiyatroya yaklaştıracağı için.","a"],
+["Sovyet sinemasının hedefi?","Seyirciyi edilgenlikten etkinliğe geçirmek, kitleleri uyandırmak ve ideolojiyi yaymak. Mutlak mutlu son yok, tek karakter öne çıkmaz.","a"],
+["Kuleshov etkisi nedir?","Aynı yüz çekimi farklı görüntülerle (çorba tabağı, tabut, çocuk) yan yana gelince seyirci farklı duygular okur.","b"],
+["Yaratıcı coğrafya nedir?","Farklı yerlerden görüntüler olsa bile kurgu zihne tek bir mekân/anlam kurdurur.","b"],
+["Pudovkin: anahtar kavram ve film?","Kurucu kurgu (bağlama / linkage). Ana (Mother, 1926). Kitabı Sinemanın Temel İlkeleri (Film Technique). Kuleshov'un öğrencisi.","b"],
+["Vertov: anahtar kavram?","Kino-Göz (Kino-Glaz): kamera insan gözünün göremediğini yakalar, gözden üstündür.","a"],
+["Vertov ve kurmaca?","Kurmaca ve dramatik filme karşı; senaryosuz, oyuncusuz, 'hayat olduğu gibi' belgesel sinema.","a"],
+["Vertov'un önemli filmi?","Kameralı Adam (Man with a Movie Camera, 1929). Filmin bir yapı olduğunu hatırlatır, kamera ve kurgu görünür kalır.","b"],
+["🎯 Eisenstein'ın kurgusu nedir?","Çarpıcı / çatışmacı / diyalektik kurgu: A çekimi (tez) + B çekimi (karşı tez) = C (sentez, yeni anlam).","a"],
+["Eisenstein ve gerilim?","Kısa planlar ve hızlı kesmeler gerilimi yükseltir, planlar uzadıkça gerilim düşer.","a"],
+["Eisenstein ve gerçeklik?","Gerçekliği olduğu gibi vermeyi değil, bozmayı savunur.","a"],
+["🎯 Potemkin Zırhlısı?","Eisenstein, 1925. Odessa Merdivenleri sahnesi, montajla gerilimi yükselten hep anılan örnek.","b"],
+["Pudovkin ile Eisenstein farkı?","Pudovkin: çekimler birbirine bağlanarak anlatıyı kurar. Eisenstein: çekimlerin çarpışmasından yeni anlam doğar.","b"],
+["Vertov ile Pudovkin farkı?","Vertov kurmacaya karşı, belgesel ve gerçek hayat. Pudovkin kurmaca anlatıyla çalışır. Ortak: filmin gerçekliğini kurgu oluşturur.","a"],
+["Bazin: gerçekçiliğin işlevi?","Gerçekçilik sinemanın en önemli işlevidir; sinema gerçekliğin teknik ve mekanik yeniden üretimidir.","a"],
+["Bazin'in Fotoğrafın Ontolojisi yılı?","1945.","b"],
+["🎯 Gerçekçi biçem öğeleri (Bazin)?","Uzun çekim (plan-sekans), alan derinliği (derin odak), kurgunun azaltılması. Müzik minimumda, kamera fazla oynamaz, geri/ileri dönüş yok, filmsel zaman gerçek zamana yakın.","a"],
+["Bazin ve yorum?","Yorumu izleyiciye bırakır.","b"],
+["Cahiers du cinéma kaç yılında kuruldu?","1951 (Bazin kurucu ortaklarından). 'En eski sinema dergisi' ifadesi doğrulanmadı, ezberleme.","b"],
+["Kracauer'in kitabı ve fikri?","Film Teorisi: Fiziksel Gerçekliğin Kurtuluşu (1960). Sinema fiziksel gerçekliği kaydeder ve ortaya çıkarır. (Derste ne anlatıldığı notlarda yok.)","b"],
+["Biçimci gelenek hangi soruyu sorar?","Sinemanın kendine özgülüğü nerede, diğer sanatlardan ayıran nedir, kurgu nasıl kullanılmalı?","a"],
+["Gerçekçi gelenek hangi soruyu sorar ve kurguya bakışı?","Sinema gerçekliği nasıl yansıtır/kaydeder? Kurgu azaltılmalı.","a"],
+["Dersin değerlendirmesi?","Vize %25, quiz %10, final %60, derse katılım %5.","a"]
+];
+
+const QUIZ=[
+// [soru, doğru, yanlışlar[3], açıklama, tag]
+["The Photoplay (1916) kimin kitabıdır?","Hugo Münsterberg",["Béla Balázs","Rudolf Arnheim","André Bazin"],"Münsterberg, psikolog; film üzerine ilk psikoloji kitabı.","b"],
+["Bilişsel film kuramının zeminini hangi isim oluşturur?","Münsterberg",["Eisenstein","Bazin","Vertov"],"İnsanlar neden film izliyor, sinema izleyicide nasıl algılanıyor sorusu onun yaklaşımıdır.","a"],
+["The Photoplay'in iki ana bölümü hangileridir?","Psikoloji ve Estetik",["Tarih ve Teknik","Kurgu ve Ses","Ontoloji ve Gerçekçilik"],"Bölüm I psikoloji (derinlik/hareket, dikkat, bellek-hayal gücü, duygular), Bölüm II estetik.","b"],
+["Münsterberg'e göre sinema dış dünyanın hangi biçimlerini aşar?","Uzay, zaman ve nedensellik",["Renk, ses ve ışık","Dikkat, bellek ve duygu","Kurgu, ritim ve ses"],"Dikkat, bellek, hayal gücü ve duygu ise uyum sağladığı iç dünyanın biçimleridir.","b"],
+["'Mikrofizyonomi' kavramı kime aittir?","Béla Balázs",["Rudolf Arnheim","Kuleshov","Kracauer"],"Yüzün küçük ifade değişimlerinin yakın planla görünür olması.","b"],
+["Der sichtbare Mensch (Görünen İnsan, 1924) kimin kitabıdır?","Béla Balázs",["Rudolf Arnheim","Hugo Münsterberg","Pudovkin"],"Sessiz sinemanın ilk etkili kuramı sayılır.","b"],
+["Balázs'ın 'görsel kültür' fikri en iyi hangisidir?","Görünür olan okunur hale geldi; görüntü sözün yerini aldı",["Söz her zaman görüntüden üstündür","Sinema yalnızca gerçeği kaydeder","Ses sinemanın özünü bozar"],"Not: Balázs'ın yakın plan vurgusuyla birlikte düşün.","a"],
+["Film als Kunst (1932) kimin kitabıdır?","Rudolf Arnheim",["Béla Balázs","André Bazin","Siegfried Kracauer"],"Türkçesi Sanat Olarak Sinema.","a"],
+["Arnheim'a göre sinemayı sanat yapan şey nedir?","Gerçekteki gibi olmaması",["Gerçeği birebir kaydetmesi","Sesin kullanılması","Uzun çekimler"],"Sinema gerçeği yansıtamaz; sanat, aracın özelliklerinden doğar.","a"],
+["Arnheim'ın sese yaklaşımı nasıldır?","Şüpheci ve karşı",["Coşkuyla destekler","İlgilenmez","Sesin sinemanın tek aracı olduğunu savunur"],"Sesin gelmesi sinemanın saflığını ve estetik homojenliğini bozar.","a"],
+["Üç erken biçimcinin (Münsterberg, Balázs, Arnheim) ortak noktası nedir?","Psikolojiyle bağları",["Hepsinin Sovyet olması","Gerçekçiliği savunmaları","Kurguya karşı çıkmaları"],"Notlarda iki ayrı defterde de aynı biçimde geçiyor.","a"],
+["Hangisi avangart film örneğidir?","Mekanik Bale (1924)",["Potemkin Zırhlısı","Ana","Kameralı Adam"],"Mekanik Bale ve Endülüs Köpeği (1929) not edilen avangart örnekleridir.","b"],
+["Endülüs Köpeği (Un chien andalou, 1929) kimlerin filmidir?","Luis Buñuel ve Salvador Dalí",["Eisenstein ve Pudovkin","Fernand Léger ve Dudley Murphy","Vertov ve Kuleshov"],"Fernand Léger ve Dudley Murphy ise Mekanik Bale'nin (1924) yapımcılarıdır.","b"],
+["Avangart film neyi dener?","Anlatısal olmayan biçimleri",["Yalnızca belgesel anlatıyı","Klasik anlatıyı pekiştirmeyi","Sessiz filmi yasaklamayı"],"Klasik anlatı geleneğini yeniden değerlendirir.","b"],
+["'Sinemayı sanat yapacak şey montajdır' görüşü kimin görüşüdür?","Sovyet montaj kuramcılarının",["Münsterberg'in","Bazin'in","Kracauer'in"],"Münsterberg'e değil, Sovyet görüşüne aittir.","a"],
+["Sovyet kuramcılar sese neden karşı çıktı?","Sinemayı tiyatroya yaklaştıracağı için",["Ses pahalı olduğu için","Sinemayı belgesele yaklaştıracağı için","Sessiz film daha gerçekçi olduğu için"],"Sinemayı görsel bir sanat olarak tiyatrodan uzak tutmak istediler.","a"],
+["Kuleshov etkisi nedir?","Aynı yüz çekimi farklı görüntülerle birleşince farklı duygu okunması",["Planların çarpışmasıyla yeni anlam doğması","Kameranın insan gözünden üstün olması","Uzun çekimle gerçeğin kaydı"],"Örnek görüntüler: çorba tabağı, tabut, çocuk.","b"],
+["'Yaratıcı coğrafya' neyi anlatır?","Farklı yerlerin görüntülerinin kurguyla tek bir mekân gibi algılanması",["Belgesel çekim yöntemini","Derin odaklı çekimi","Seyircinin kültürel birikimini"],"Kurgu zihne tek bir anlam kurdurur.","b"],
+["Kurucu kurgu (bağlama / linkage) kimin kavramıdır?","Pudovkin",["Eisenstein","Vertov","Bazin"],"Çekimler birbirine bağlanarak anlatıyı kurar.","b"],
+["Pudovkin'in önemli filmi hangisidir?","Ana (Mother, 1926)",["Potemkin Zırhlısı","Kameralı Adam","Endülüs Köpeği"],"Kitabı: Sinemanın Temel İlkeleri (Film Technique).","b"],
+["Kino-Göz kavramı kime aittir?","Dziga Vertov",["Eisenstein","Pudovkin","Kuleshov"],"Kamera insan gözünün göremediğini yakalar, gözden üstündür.","a"],
+["Vertov'un Kameralı Adam'ı (Man with a Movie Camera) hangi yıldadır?","1929",["1916","1925","1945"],"Filmin bir yapı olduğunu hatırlatır; kamera ve kurgu görünür kalır.","b"],
+["Vertov kurmaca film hakkında ne düşünür?","Kurmaca ve dramatik filme karşıdır",["Kurmacayı belgeselden üstün tutar","Yalnızca oyuncu kullanır","Senaryoyu zorunlu sayar"],"Senaryosuz, oyuncusuz 'hayat olduğu gibi' belgesel yaklaşım.","a"],
+["Çarpıcı / çatışmacı / diyalektik kurgu kime aittir?","Eisenstein",["Pudovkin","Bazin","Balázs"],"Tez + karşı tez = sentez; A+B=C.","a"],
+["Eisenstein'a göre A çekimi + B çekimi = ?","C: yeni bir anlam (sentez)",["A'nın kopyası","Yalnızca iki çekimin toplamı","Gerçek zaman"],"Marksist diyalektiğin kurguya uygulanması.","a"],
+["Potemkin Zırhlısı'nın yılı ve yönetmeni?","1925, Eisenstein",["1926, Pudovkin","1929, Vertov","1932, Arnheim"],"Odessa Merdivenleri sahnesi en çok anılan örnektir.","b"],
+["Eisenstein'a göre gerilimi ne yükseltir?","Kısa planlar ve hızlı kesmeler",["Uzun planlar","Derin odak","Sessizlik"],"Planlar uzadıkça gerilim düşer.","a"],
+["Pudovkin ile Eisenstein arasındaki temel fark nedir?","Pudovkin bağlama (kurucu kurgu), Eisenstein çarpışma",["Pudovkin belgesel, Eisenstein kurmaca","Pudovkin sese yakın, Eisenstein sese karşı","Pudovkin gerçekçi, Eisenstein psikolojik"],"Pudovkin anlatıyı çekimleri ekleyerek kurar; Eisenstein çarpışmadan anlam doğurur.","b"],
+["Vertov ile Pudovkin arasındaki temel fark nedir?","Vertov kurmacaya karşı belgeselci, Pudovkin kurmaca anlatıyla çalışır",["Vertov kurmaca, Pudovkin belgesel","İkisi de kurgu karşıtı","Vertov Alman, Pudovkin Fransız"],"Ortak nokta: filmin gerçekliğini kurgunun oluşturması.","a"],
+["Bazin'in gerçekçi biçemine ait olmayan hangisidir?","Hızlı kesmeler ve yoğun kurgu",["Plan-sekans","Derin odak","Kameranın az oynaması"],"Bazin kurgunun azaltılmasını savunur.","a"],
+["Bazin'e göre sinemanın en önemli işlevi nedir?","Gerçekçilik (gerçekliği yansıtmak)",["Kitleleri uyandırmak","Psikolojik etki yaratmak","Sesle tiyatroya yaklaşmak"],"Sinema gerçekliğin teknik ve mekanik yeniden üretimidir.","a"],
+["Fotoğrafın Ontolojisi (1945) kimindir?","André Bazin",["Siegfried Kracauer","Rudolf Arnheim","Vertov"],"Fotoğraf ve sinema gerçeği yansıtmak amacıyla ortaya çıktı.","b"],
+["Cahiers du cinéma hangi yıl kuruldu?","1951",["1916","1932","1960"],"Bazin kurucu ortaklarındandır. 'En eski sinema dergisi' ifadesi doğrulanmadı.","b"],
+["Film Teorisi: Fiziksel Gerçekliğin Kurtuluşu (1960) kimindir?","Siegfried Kracauer",["André Bazin","Béla Balázs","Eisenstein"],"Sinema fiziksel gerçekliği kaydeder ve ortaya çıkarır.","b"],
+["Biçimci gelenekte yer alan isimler hangileridir?","Münsterberg, Balázs, Arnheim ve Sovyet montaj kuramcıları",["Yalnızca Bazin ve Kracauer","Yalnızca Metz ve Mulvey","Yalnızca Vertov"],"Sovyet kuramcılar da biçimci gelenekten sayılır; erken biçimcilerden ayrı bir gruptur.","c"],
+["Gerçekçi gelenek kurguya nasıl bakar?","Azaltılmalıdır",["Her şeyin merkezidir","Yalnızca belgeselde kullanılır","Sese bağlıdır"],"Bazin: plan-sekans ve derin odak.","a"],
+["Derste vize ağırlığı kaçtır?","%25",["%10","%60","%5"],"Quiz %10, final %60, katılım %5.","a"],
+["Ders programına göre 5. hafta konusu nedir?","Bazin ve Kracauer (gerçekçilik)",["Kuleshov ve Pudovkin","Vertov ve Eisenstein","Metz ve göstergebilim"],"3. hafta Kuleshov-Pudovkin, 4. hafta Vertov-Eisenstein.","a"]
+];
+
+const WHO=[
+// [ifade, doğru, tag]
+["Kamera insan gözünün göremediğini yakalar; gözden üstündür.","Vertov","a"],
+["Çekimler birbirine bağlanarak anlatıyı kurar.","Pudovkin","b"],
+["Anlam iki çekimin çarpışmasından doğar (A+B=C).","Eisenstein","a"],
+["Aynı yüz farklı görüntülerle yan yana gelince farklı duygu okunur.","Kuleshov","b"],
+["Sinema gerçeği yansıtamaz; sanat gerçekten ayrıldığı için sanattır.","Arnheim","a"],
+["Yakın plan ve mikrofizyonomi sinemanın ayırt edici özelliğidir.","Balázs","b"],
+["Film üzerine ilk psikoloji kitabı: dikkat, bellek, hayal gücü ve duygu.","Münsterberg","b"],
+["Plan-sekans ve derin odak; kurgu azaltılmalı.","Bazin","a"],
+["Sinema fiziksel gerçekliği kaydeder ve ortaya çıkarır.","Kracauer","b"],
+["Kurmaca ve dramatik filme karşı; hayat olduğu gibi belgesel.","Vertov","a"],
+["Sesin gelmesi sinemanın saflığını bozar.","Arnheim","a"],
+["Görünür olan okunur hale geldi; görüntü sözün yerini aldı.","Balázs","a"],
+["Gerçekliği olduğu gibi vermeyi değil, bozmayı savunur.","Eisenstein","a"],
+["Fotoğrafın Ontolojisi (1945) ve Cahiers du cinéma.","Bazin","b"],
+["Sinema, dış dünyanın biçimlerini (uzay, zaman, nedensellik) aşar ve iç dünyanın biçimlerine uyar.","Münsterberg","b"],
+["Yaratıcı coğrafya.","Kuleshov","b"]
+];
+const NAMES=["Münsterberg","Balázs","Arnheim","Kuleshov","Pudovkin","Vertov","Eisenstein","Bazin","Kracauer"];
+
+const EXAM=[
+["Biçimci ve gerçekçi gelenek arasındaki farkı anlatın.","Biçimciler sinemayı sanat yapan şeyi gerçeklikten ayrılan biçimde ve kurguda arar (Münsterberg, Balázs, Arnheim, Sovyet montaj). Gerçekçiler gerçekliğin kaydını ve kurgunun azaltılmasını savunur (Bazin, Kracauer). Biçimcilerin ortak noktası: sinemayı basit, mekanik bir araç saymamaları.","a"],
+["Münsterberg'in film kuramına katkısı nedir?","The Photoplay (1916): film üzerine ilk psikoloji kitabı. Psikoloji (derinlik/hareket, dikkat, bellek-hayal gücü, duygu) ve estetik. Sinema dış dünyanın biçimlerini aşar, iç dünyanın biçimlerine uyar. Bilişsel film kuramının zemini.","b"],
+["Balázs'ın yakın plan ve görsel kültür fikirlerini açıklayın.","Yakın plan sinemanın ayırt edici aracıdır; mikrofizyonomi. Görünür olan okunur hale geldi, görüntü sözün yerini aldı. Eserler: Der sichtbare Mensch (1924), Der Geist des Films (1930).","b"],
+["Arnheim'a göre sinema neden sanattır? Sese ve montaja bakışı nedir?","Gerçeği yansıtmadığı, ondan ayrılan estetik unsurlarla biçim oluşturduğu için. Sese şüpheci ve karşı (saflığı bozar). Montaj sinemanın en önemli kısmıdır. Film als Kunst, 1932.","a"],
+["Kuleshov etkisini bir örnekle açıklayın.","Aynı yüz çekimi çorba tabağı, tabut veya çocuk görüntüsüyle yan yana gelince seyirci farklı duygu okur. İki çekimin etkileşiminden tek tek çekimden daha fazla anlam çıkar. Yaratıcı coğrafya ile birlikte düşün.","b"],
+["🎯 Çarpıcı / çatışmacı / diyalektik kurgu nedir?","Eisenstein: anlam çekimlerin yan yana gelmesinden değil çarpışmasından doğar. A (tez) + B (karşı tez) = C (sentez). Her çekim kendi içinde çelişir ve diğerleriyle çarpışır. Örnek: Potemkin Zırhlısı (1925), Odessa Merdivenleri; kısa planlar ve hızlı kesmeler gerilimi yükseltir.","a"],
+["Pudovkin ve Eisenstein'ın kurgu anlayışını karşılaştırın.","Pudovkin: kurucu kurgu / bağlama, çekimler eklenerek anlatıyı kurar; Ana (1926); anlatı, oyuncu ve karakter öne çıkar. Eisenstein: çarpışma, diyalektik, A+B=C.","b"],
+["Vertov ile Pudovkin arasındaki fark nedir?","Vertov: Kino-Göz, kurmacaya ve oyunculuğa karşı, belgesel, Kameralı Adam (1929). Pudovkin: kurmaca anlatı. Ortak: filmin gerçekliğini kurgu oluşturur.","a"],
+["🎯 Gerçekçilik nedir? Bazin'in biçemini anlatın.","Gerçekçilik sinemanın en önemli işlevi; sinema gerçekliğin teknik ve mekanik yeniden üretimi (Fotoğrafın Ontolojisi, 1945). Plan-sekans, derin odak, az kurgu; zaman gerçek zamana yakın, müzik minimumda, kamera fazla oynamaz; yorum izleyiciye bırakılır. Örnek: İtalyan yeni gerçekçiliği.","a"],
+["🎯 Avangart film akımında neler vardır?","Anlatısal olmayan, deneysel biçimler; 1920'lerde Fransa, Almanya, Rusya. Örnekler: Mekanik Bale (1924) ve Endülüs Köpeği (1929).","b"]
+];
+
+const TABLES={
+big:{t:"Biçimci ve gerçekçi gelenek",h:["","Biçimci gelenek","Gerçekçi gelenek"],r:[
+["Temel soru","Sinemanın kendine özgülüğü nerede? Diğer sanatlardan ayıran nedir? Kurgu nasıl kullanılmalı?","Sinema gerçekliği nasıl yansıtır, kaydeder?"],
+["İsimler","Münsterberg, Balázs, Arnheim ve Sovyet montaj kuramcıları","Bazin, Kracauer"],
+["Kurgu","Çok önemli, özellikle montaj","Azaltılmalı (Bazin)"],
+["Gerçekliğe bakış","Sinema basit mekanik araç değildir; gerçeği yansıtmaz, biçim oluşturur","Gerçekliğin kaydı ve yeniden üretimi"]]},
+early:{t:"Erken biçimciler (hafta 2)",h:["","Münsterberg","Balázs","Arnheim"],r:[
+["Eser / yıl","The Photoplay, 1916","Der sichtbare Mensch, 1924","Film als Kunst, 1932"],
+["Anahtar fikir","Psikoloji: dikkat, bellek, hayal gücü, duygu; bilişsel kuram","Yakın plan, mikrofizyonomi, görsel kültür","Sanat gerçekten ayrıldığı için sanat; ses karşıtı; montaj önemli"],
+["Ortak","Psikolojiyle bağ","Psikolojiyle bağ","Psikolojiyle bağ"]]},
+sov:{t:"Sovyet isimleri (hafta 3-4)",h:["","Kuleshov","Pudovkin","Vertov","Eisenstein"],r:[
+["Anahtar kavram","Kuleshov etkisi","Kurucu kurgu (bağlama)","Kino-Göz","Çarpışma, diyalektik kurgu"],
+["Montaj","Çekimlerin etkileşimi anlam üretir","Çekimler eklenerek anlatıyı kurar","Gerçek hayattan parçaların kurgusu","İki çekimin çarpışması yeni anlam (A+B=C)"],
+["Film türü","Deneysel / laboratuvar","Kurmaca anlatı","Belgesel, kurmacaya karşı","Kurmaca, kitle, propaganda"],
+["Örnek","Mozzhukhin deneyi","Ana (1926)","Kameralı Adam (1929)","Potemkin Zırhlısı (1925)"]]},
+pe:{t:"Pudovkin ve Eisenstein",h:["","Pudovkin","Eisenstein"],r:[
+["Kurgu","Bağlama / kurucu kurgu","Çarpışma / diyalektik kurgu"],
+["Formül","Çekim + çekim = anlatı","A (tez) + B (karşı tez) = C (sentez)"],
+["Film","Ana (1926)","Potemkin Zırhlısı (1925)"]]},
+vp:{t:"Vertov ve Pudovkin",h:["","Vertov","Pudovkin"],r:[
+["Kurmaca","Karşı","Kurmaca anlatıyla çalışır"],
+["Oyuncu / senaryo","Senaryosuz, oyuncusuz, hayat olduğu gibi","Anlatı, oyuncu ve karakter öne çıkar"],
+["Anahtar","Kino-Göz, belgesel","Kurucu kurgu"],
+["Ortak","Filmin gerçekliğini kurgu oluşturur","Filmin gerçekliğini kurgu oluşturur"]]},
+bk:{t:"Gerçekçi gelenek (hafta 5)",h:["","Bazin","Kracauer"],r:[
+["Eser","Fotoğrafın Ontolojisi (1945); Cahiers du cinéma (1951, kurucu ortak)","Film Teorisi: Fiziksel Gerçekliğin Kurtuluşu (1960)"],
+["Fikir","Plan-sekans, derin odak, az kurgu; yorum izleyicide","Sinema fiziksel gerçekliği kaydeder ve ortaya çıkarır"],
+["Notlarda","Ayrıntılı","Yalnızca isim; ders içeriği yok"]]}
+};
+
+const TIMELINE=[
+["1916","Münsterberg, The Photoplay"],
+["1924","Balázs, Der sichtbare Mensch · Mekanik Bale (avangart)"],
+["1925","Eisenstein, Potemkin Zırhlısı"],
+["1926","Pudovkin, Ana (Mother)"],
+["1929","Vertov, Kameralı Adam · Buñuel ve Dalí, Endülüs Köpeği (avangart)"],
+["1930","Balázs, Der Geist des Films"],
+["1932","Arnheim, Film als Kunst"],
+["1945","Bazin, Fotoğrafın Ontolojisi · Balázs, Iskusstvo Kino"],
+["1951","Cahiers du cinéma kuruldu (Bazin kurucu ortak)"],
+["1960","Kracauer, Film Teorisi: Fiziksel Gerçekliğin Kurtuluşu"]
+];
+
+const SUMMARY=[
+["Hafta 2 – Münsterberg",["Psikolog; film üzerine ilk psikoloji kitabı, The Photoplay (1916). ✔✔","Bölüm I psikoloji (derinlik/hareket, dikkat, bellek-hayal gücü, duygu), Bölüm II estetik. ✔","Sinema dış dünyanın biçimlerini (uzay, zaman, nedensellik) aşar, iç dünyanın biçimlerine uyar. ✔","Bilişsel film kuramının zemini: insanlar neden film izliyor? ✔✔","Zihin boşlukları doldurur; yakın plan dikkati yönetir. ◐"]],
+["Hafta 2 – Balázs",["Macar kuramcı. Der sichtbare Mensch (1924), Der Geist des Films (1930), Iskusstvo Kino (1945). ✔","Yakın plan ve mikrofizyonomi. ✔","Görsel kültür: görünür olan okunur hale geldi. ✔✔","Sinema halk sanatı; izleyici aktif. ◐","Not: Balázs yalnızca tek defterden geliyor."]],
+["Hafta 2 – Arnheim",["Film als Kunst (1932). ✔✔","Sinema gerçeği yansıtamaz; sanat aracın özelliklerinden doğar. ✔✔","Montaj en önemli kısım. ✔✔","Sese şüpheci ve karşı. ✔✔","Avangart örnekleri: Mekanik Bale (1924), Endülüs Köpeği (1929). ✔"]],
+["Hafta 3-4 – Sovyet montaj",["Ortak: montaj sinemanın doğası ve yaratıcılığının merkezinde; filmin gerçekliğini kurgu oluşturur. ✔✔","Sosyalist gerçeklikten beslenir ama biçimsel olarak gerçekçi değildir; sinemayı kitleleri aydınlatmak için kullanırlar. ✔✔","Sese karşı: tiyatroya yaklaştırır. ✔✔","Kuleshov etkisi, yaratıcı coğrafya. ✔","Pudovkin: kurucu kurgu, Ana (1926). ✔","Vertov: Kino-Göz, Kameralı Adam (1929), kurmacaya karşı. ✔✔","Eisenstein: çarpışma, A+B=C, Potemkin (1925). ✔✔"]],
+["Hafta 5 – Bazin ve Kracauer",["Bazin: gerçekçilik sinemanın en önemli işlevi. ✔✔","Plan-sekans, derin odak, az kurgu; müzik minimumda, kamera az oynar. ✔✔","Fotoğrafın Ontolojisi (1945); Cahiers du cinéma (1951). ✔","Kracauer: Film Teorisi (1960); fiziksel gerçekliği kaydeder ve ortaya çıkarır. ✔ (derste ne anlatıldığı bilinmiyor)"]]
+];
+
+/* ============ YARDIMCI ============ */
+const $=s=>document.querySelector(s);
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let store={};try{store=JSON.parse(localStorage.getItem('fk')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('fk',JSON.stringify(store))}catch(e){}};
+let onlyStrong=!!store.strong;
+const tg=t=>`<span class="tag t-${t}">${TAGS[t]}</span>`;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const useItem=x=>!onlyStrong||x[x.length-1]!=='c';
+
+const TABS=[["ozet","Özet"],["kart","Flashcard"],["quiz","Quiz"],["kim","Kim söyledi?"],["tablo","Tablolar"],["zaman","Zaman çizelgesi"],["sinav","Sınav provası"],["not","Uyarılar"]];
+const nav=$('#nav');
+TABS.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.dataset.k=k;b.onclick=()=>go(k);nav.appendChild(b)});
+function filterBar(){return `<label class="f"><input type="checkbox" id="fil" ${onlyStrong?'checked':''}> Yalnızca ✔✔ ve ✔ bilgiler (◐ olanları gizle)</label>`}
+function bindFilter(re){const c=$('#fil');if(c)c.onchange=()=>{onlyStrong=c.checked;store.strong=onlyStrong;save();re()}}
+function go(k){location.hash=k;[...nav.children].forEach(b=>b.classList.toggle('on',b.dataset.k===k));window.scrollTo(0,0);VIEWS[k]()}
+
+/* ============ GÖRÜNÜMLER ============ */
+const VIEWS={
+ozet(){
+ $('#app').innerHTML=`<div class="card"><h2>Hızlı özet</h2><p class="note">Her satırın sonundaki işaret güvenilirlik düzeyidir. Önce 🎯 işaretli sınav ipuçlarını çalış.</p>
+ <div class="card warn"><b>🎯 Notlarda “sınavda çıkabilir” denenler:</b><ul><li>Çarpıcı / çatışmacı / diyalektik kurgu nedir?</li><li>Avangart film akımında ne var?</li><li>Gerçekçilik nedir? (örnek çıkabilir)</li><li>Potemkin Zırhlısı önemli</li><li>Vertov ile Pudovkin farkı</li></ul></div></div>`+
+ SUMMARY.map(([h,l])=>`<details><summary>${h}</summary><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`).join('');
+},
+kart(){
+ let deck=FLASH.map((c,i)=>[...c,i]).filter(useItem);
+ let known=new Set(store.known||[]);
+ let queue=sh(deck.filter(c=>!known.has(c[3])));
+ let cur=0,show=false;
+ const draw=()=>{
+  const pct=Math.round(100*deck.filter(c=>known.has(c[3])).length/Math.max(deck.length,1));
+  if(!queue.length){
+   $('#app').innerHTML=`<div class="card">${filterBar()}<div class="bar"><i style="width:${pct}%"></i></div><h2>Deste bitti 🎉</h2><p>Bildiklerin: ${deck.filter(c=>known.has(c[3])).length}/${deck.length}</p><button class="b p" id="rs">Hepsini yeniden çalış</button></div>`;
+   bindFilter(VIEWS.kart);$('#rs').onclick=()=>{store.known=[];save();VIEWS.kart()};return;
+  }
+  const c=queue[cur%queue.length];
+  $('#app').innerHTML=`<div class="card">${filterBar()}<div class="bar"><i style="width:${pct}%"></i></div><div class="note">Kalan: ${queue.length} · Bildiğin: ${pct}%</div></div>
+  <div class="card fc" id="fc"><div>${show?esc(c[1])+' '+tg(c[2]):esc(c[0])}<small>${show?'':'(cevabı görmek için dokun)'}</small></div></div>
+  <div class="row"><button class="b" id="again">Tekrar sor</button><button class="b p" id="got">Bildim</button><button class="b" id="shuf">Karıştır</button></div>`;
+  bindFilter(VIEWS.kart);
+  $('#fc').onclick=()=>{show=!show;draw()};
+  $('#got').onclick=()=>{known.add(c[3]);store.known=[...known];save();queue.splice(cur%queue.length,1);show=false;draw()};
+  $('#again').onclick=()=>{cur++;show=false;draw()};
+  $('#shuf').onclick=()=>{queue=sh(queue);cur=0;show=false;draw()};
+ };draw();
+},
+quiz(){
+ let pool=QUIZ.map((q,i)=>[...q,i]).filter(q=>!onlyStrong||q[4]!=='c');
+ const start=(items)=>{
+  let qs=sh(items),i=0,score=0,wrong=[];
+  const draw=()=>{
+   if(i>=qs.length){
+    $('#app').innerHTML=`<div class="card"><h2>Sonuç: ${score}/${qs.length}</h2><div class="bar"><i style="width:${Math.round(100*score/qs.length)}%"></i></div>${wrong.length?`<p>Yanlışların:</p><ul>${wrong.map(w=>`<li>${esc(w[0])}<br><b>${esc(w[1])}</b></li>`).join('')}</ul><button class="b p" id="rw">Yanlışları tekrar çöz</button> `:'<p>Hepsi doğru 👏</p>'}<button class="b" id="ra">Yeni quiz</button></div>`;
+    if(wrong.length)$('#rw').onclick=()=>start(wrong);
+    $('#ra').onclick=()=>VIEWS.quiz();return;
+   }
+   const q=qs[i],opts=sh([q[1],...q[2]]);
+   $('#app').innerHTML=`<div class="card">${filterBar()}<div class="note">Soru ${i+1}/${qs.length} · Doğru: ${score}</div><div class="bar"><i style="width:${Math.round(100*i/qs.length)}%"></i></div><h3>${esc(q[0])}</h3><div id="o">${opts.map(o=>`<button class="b opt">${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
+   bindFilter(VIEWS.quiz);
+   document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const ok=b.textContent===q[1];
+    document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.textContent===q[1])x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    if(ok)score++;else wrong.push(q);
+    $('#fb').innerHTML=`<p><b>${ok?'Doğru.':'Yanlış.'}</b> Doğru cevap: ${esc(q[1])} ${tg(q[4])}<br>${esc(q[3])}</p><button class="b p" id="nx">${i+1<qs.length?'Sonraki':'Sonucu gör'}</button>`;
+    $('#nx').onclick=()=>{i++;draw()};
+   });
+  };draw();
+ };
+ start(pool);
+},
+kim(){
+ let items=sh(WHO.map(w=>w).filter(useItem)),i=0,score=0;
+ const draw=()=>{
+  if(i>=items.length){$('#app').innerHTML=`<div class="card"><h2>Sonuç: ${score}/${items.length}</h2><button class="b p" id="a">Yeniden</button></div>`;$('#a').onclick=()=>VIEWS.kim();return}
+  const w=items[i];
+  $('#app').innerHTML=`<div class="card">${filterBar()}<div class="note">${i+1}/${items.length} · Doğru: ${score}</div><h3>Bu ifade kime ait?</h3><p>“${esc(w[0])}”</p><div class="row">${NAMES.map(n=>`<button class="b nm">${n}</button>`).join('')}</div><div id="fb"></div></div>`;
+  bindFilter(VIEWS.kim);
+  document.querySelectorAll('.nm').forEach(b=>b.onclick=()=>{
+   const ok=b.textContent===w[1];if(ok)score++;
+   document.querySelectorAll('.nm').forEach(x=>{x.disabled=true;if(x.textContent===w[1])x.classList.add('opt','ok')});
+   if(!ok)b.classList.add('opt','no');
+   $('#fb').innerHTML=`<p><b>${ok?'Doğru.':'Yanlış.'}</b> Cevap: ${w[1]} ${tg(w[2])}</p><button class="b p" id="nx">Sonraki</button>`;
+   $('#nx').onclick=()=>{i++;draw()};
+  });
+ };draw();
+},
+tablo(){
+ $('#app').innerHTML=Object.values(TABLES).map(t=>`<div class="card"><h2>${t.t}</h2><div class="scroll"><table><tr>${t.h.map(h=>`<th>${h}</th>`).join('')}</tr>${t.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div></div>`).join('')+
+ `<p class="note">Tablolar çalışma notundaki ✔✔/✔ bilgilerden hazırlandı.</p>`;
+},
+zaman(){
+ $('#app').innerHTML=`<div class="card"><h2>Eserlerin zaman çizelgesi</h2><div class="tl">${TIMELINE.map(([y,t])=>`<div><b>${y}</b><br>${esc(t)}</div>`).join('')}</div></div>`;
+},
+sinav(){
+ let i=0,sc=store.exam||{};
+ const draw=()=>{
+  const q=EXAM[i];
+  $('#app').innerHTML=`<div class="card"><div class="note">Soru ${i+1}/${EXAM.length}</div><h3>${esc(q[0])}</h3><textarea id="ans" placeholder="Cevabını kendi cümlelerinle yaz..."></textarea><div class="row"><button class="b p" id="rv">Cevap iskeletini göster</button></div><div id="sk"></div><div class="row" style="margin-top:10px"><button class="b" id="pv" ${i?'':'disabled'}>Önceki</button><button class="b" id="nx" ${i<EXAM.length-1?'':'disabled'}>Sonraki</button></div></div>`;
+  $('#rv').onclick=()=>{$('#sk').innerHTML=`<div class="card"><b>İskelet</b> ${tg(q[2])}<p>${esc(q[1])}</p><div class="row"><button class="b" data-s="2">Tam bildim</button><button class="b" data-s="1">Kısmen</button><button class="b" data-s="0">Bilemedim</button></div><p class="note">${({2:'Tam bildim',1:'Kısmen',0:'Bilemedim'})[sc[i]]||'Henüz işaretlenmedi'}</p></div>`;
+   document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{sc[i]=+b.dataset.s;store.exam=sc;save();draw();$('#rv').click()})};
+  $('#pv').onclick=()=>{i--;draw()};$('#nx').onclick=()=>{i++;draw()};
+ };draw();
+},
+not(){
+ $('#app').innerHTML=`<div class="card warn"><h2>Bilmen gerekenler</h2><ul>
+ <li><b>Eksik notlar:</b> 1, 6, 7 ve 8. haftalar ile Kracauer'in ders içeriği için elimizde not yok. Vize kapsamını ders sorumlusundan veya arkadaşından teyit et.</li>
+ <li><b>Bilerek dışarıda bırakılanlar:</b> Okunamayan satırlar (Münsterberg'in bulanık sayfası, Balázs'ın Brecht/müzik satırları, Pudovkin'in senaryo geliştirme maddeleri ve yıldız sistemi, Eisenstein'ın 'planlar kısaldıkça anlam azalır' satırı, Bazin'in 'direkt çekim ekonomik' satırı vb.). Bunları ezberleme.</li>
+ <li><b>Sovyet etiketi:</b> Notlarda Sovyet montaj kuramcıları biçimci gelenekten sayılır; Münsterberg-Balázs-Arnheim ayrı bir erken dönem grubudur. 'Sinemayı sanat yapacak şey montaj' Sovyet görüşüdür, Münsterberg'in değil. ◐</li>
+ <li><b>Cahiers du cinéma:</b> 'En eski sinema dergisi' ifadesi doğrulanmadı; güvenli bilgi: 1951'de kurulan etkili dergi.</li>
+ <li><b>Arnheim ve ses:</b> 'Şüpheci ve karşı' demek güvenli.</li>
+ <li><b>İşaretler:</b> ✔✔ iki ayrı defter ve/veya ders formu; ✔ dış kaynak; ◐ tek okuma veya genel bilgi. Şüphede kalırsan ◐ olanları filtreyle gizleyebilirsin.</li></ul></div>
+ <div class="card"><h3>İlerlemeni sıfırla</h3><button class="b" id="rs">Flashcard ve sınav ilerlemesini sil</button></div>`;
+ $('#rs').onclick=()=>{store={};save();onlyStrong=false;go('not')};
+}
+};
+go((location.hash||'#ozet').slice(1) in VIEWS?(location.hash||'#ozet').slice(1):'ozet');
+</script>
+</body>
+</html>
