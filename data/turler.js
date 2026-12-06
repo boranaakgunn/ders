@@ -1,22 +1,26 @@
-/* Sinemada Türler (RTS342) – Hafta 1-6
-   Kaynak: arkadaş notları (docx). Etiketler: a = ders notu (normal metin), b = ayrıca doğrulandı, c = ek bilgi / doğrulanmadı */
+/* Sinemada Türler (RTS342) – Hafta 1-7
+   Kaynak: (1) arkadaş notları (docx), (2) ikinci öğrencinin el yazısı defteri (9 sayfa foto: polisiye, kara film, neo-noir, melodram).
+   Etiketler: a = ders notu (normal metin), b = ayrıca doğrulandı, c = ek bilgi / doğrulanmadı */
 window.COURSES = window.COURSES || {};
 window.COURSES.turler = {
   id: "turler",
   title: "Sinemada Türler",
   code: "RTS342",
   teacher: "Doç. Dr. Dilan Ercan",
-  scope: "Hafta 1–6 (tür kavramı, western, gangster, polisiye, kara film ve neo-noir)",
-  status: "Quiz yaklaşıyor. 7–14. haftalar (melodram, komedi, müzikal, korku, bilimkurgu, fantastik, animasyon, belgesel) için not henüz yok.",
+  scope: "Hafta 1–7 (tür kavramı, western, gangster, polisiye, kara film ve neo-noir, melodram)",
+  status: "Quiz yaklaşıyor. İki öğrencinin notu birleştirildi (docx + el yazısı defter). 8–14. haftalar (komedi, müzikal, korku, bilimkurgu, fantastik, animasyon, belgesel) için not henüz yok.",
   tagLabels: { a: "Ders notu", b: "Doğrulandı", c: "Ek bilgi" },
   filterText: "Ek bilgi ve doğrulanmamış satırları gizle",
-  tagHelp: "Ders notu: arkadaşının notlarındaki asıl metin. Doğrulandı: ayrıca dış kaynakla kontrol edildi. Ek bilgi: nota sonradan eklenmiş, hoca slaytıyla karşılaştır.",
+  tagHelp: "Ders notu: iki öğrencinin notlarındaki asıl metin (docx ve el yazısı defter). Doğrulandı: ayrıca dış kaynakla kontrol edildi. Ek bilgi: nota sonradan eklenmiş ya da notta okunması şüpheli; hoca slaytıyla karşılaştır.",
   hints: [
     "Gangster konusu notta 'sınavda çıkma ihtimali yüksek' diye işaretli.",
     "Polisiye alt türlerini kronolojik sırayla bil (altı alt tür).",
     "Klasik kara film ile neo-noir farkları (karşılaştırma tablosu).",
     "Eril kriz ve femme fatale ilişkisi.",
-    "Western ile gangster karşılaştırması."
+    "Western ile gangster karşılaştırması.",
+    "Hasan Akbulut, 'Türden Türselliğe' yazısı: ikinci defterde 'önemli, sınavda çıkacak' diye not edilmiş.",
+    "Melodram: 14 maddelik özellik listesi (kodlar) ve paradokslar.",
+    "Neo-noir: klasikten sonraki 6 değişiklik; polisiye alt türlerinde polisin nasıl gösterildiği."
   ],
 
   summary: [
@@ -68,7 +72,17 @@ window.COURSES.turler = {
       ["3. Kanuna sadık polis (1940): yarı belgesel, kahraman kurum ve ekiptir; The Naked City (1948).", "a"],
       ["4. Vigilante (1960–1970): adaleti kendi eliyle sağlar; Dirty Harry (1971), Death Wish (1974).", "a"],
       ["5. Aksiyon kahramanı polis (1980): Die Hard, Lethal Weapon; buddy cop; Siyahiler sinemaya dahil olmaya başlar.", "a"],
-      ["6. Criminalist (1990–2000): seri katil, psikolojik profil, akıl hocası ve çaylak; Kuzuların Sessizliği, S7ven, Kopya Cinayetler.", "a"]
+      ["6. Criminalist (1990–2000): seri katil, psikolojik profil, akıl hocası ve çaylak; Kuzuların Sessizliği, S7ven, Kopya Cinayetler.", "a"],
+      ["Polisiyede olayı polis ve dedektifin gözünden görürüz; tür, suçun ardındaki olayın çözülmesine, gizemin aydınlatılmasına dayanır ve işin içinde soruşturma vardır. Dedektif ne biliyorsa izleyici de onu bilir; bilgi filmde azar azar verilir, izleyicinin bilgisi sınırlandırılır. Geçmişe dair merak, şu ana dair endişe ve sonunda şaşkınlık yaratılır.", "a"],
+      ["Klasik dedektif (1903, 30'lu yıllar): sidekick ortak figürdür (örn. Dr. Watson). Dedektif suçluyu zihinsel yolla, dilbazlıkla yakalar ve filmin sonunda her türlü yakalar; notta 'muhafazakâr bir tür' denir.", "a"],
+      ["Hard boiled (çetin ceviz, 40'lı yıllar): ağzı bozuk, sert dedektif. Suç korkutucu bir unsurdur; dedektifin adalet anlayışı motivasyonu yoktur. Film üretim yasası gereği mutlu sonla biter; polis karakteri beceriksiz ya da yozlaşmıştır. Örnek: Malta Şahini, Cinayet Sevgilim.", "a"],
+      ["Kanuna sadık polis (40'lı yıllar): polis son derece cesur ve güvenilirdir; hard boiled'ın aksine polisin itibarı geri alınır, polis asla yozlaştırılmaz.", "a"],
+      ["Kanunu kendisi uygulayan (vigilante, 60–70'ler): intikamcı, yasadışı yoldan intikam alan polis; suçlular da çok şiddetli ve karşı güçte güçlüdür. Örnek: Kirli Harry. 1968'de film üretim yasasının kalkmasıyla bu filmlerde şiddet çok fazladır.", "a"],
+      ["Aksiyon kahramanı polis (80'ler): Amerika'da ırk tartışmalarının ve Siyahilerin haklarının genişlediği dönemde Siyahiler de filme dahil edilir; amaç Siyahi izleyiciyi de sinemaya çekmektir. Ortaklar zıttır (siyah–beyaz, karakter olarak da; örn. Lethal Weapon), ortak düşmana karşı savaşır ve zıtlıklara rağmen dostluk geliştirir. Erkek bedeninin yüceltildiği filmlerdir; polis fedakâr, ideal karakterdir ve ufak suçlarla değil örgütlerle uğraşır.", "a"],
+      ["Criminalist polis: ortaklardan biri akıl hocası, diğeri çaylaktır; biri sahada çalışırken diğeri onu yönetir (örn. Kemik Koleksiyoncusu). Fiziksel kuvvetin gereksizliği ortaya konur; aksiyon kahramanı gibi kas gücü gerektiren suçlar yoktur; Siyahi ve kadın karakterler öne çıkar.", "a"],
+      ["Notta bu alt türün suçları 'bilişim suçları' diye geçiyor; ancak verilen örnekler (Seven, Kemik Koleksiyoncusu) seri katil filmleridir. Sınavda hocanın tanımını yaz (Uyarılar bölümüne bak).", "c"],
+      ["Türk sinemasında polisiyenin gelişimi (notlara göre): Zehir Kaçakçıları, İstanbul Canavarı, Kör Kuyu, İstanbul Macerası. Cüneyt Arkın önemli bir polis figürüdür; notta Türk polisiyesinde hikâyenin her zaman mutlu sonla bittiği yazılı.", "a"],
+      ["Yeni örnekler: Ejder Kapanı (2010, Uğur Yücel) ve Av Mevsimi (2010, Yavuz Turgul); ikisi de polis soruşturmasını anlatır.", "b"]
     ]],
     ["Hafta 6 – Kara film ve neo-noir", [
       ["Kara filmde her zaman suç vardır. 'Film noir' terimini ilk kullanan Fransız eleştirmen Nino Frank'tir (1946). Tür mü üslup mu olduğu tartışmalıdır.", "b"],
@@ -78,7 +92,35 @@ window.COURSES.turler = {
       ["Eril kriz: savaşa giden erkekler dönünce özgürleşmiş kadınlarla karşılaşıp kriz yaşar. Femme fatale bu kaygının sinemadaki (kötü) temsilidir.", "a"],
       ["Klasik dönemin sonu: Touch of Evil / Bitmeyen Balayı (1958).", "b"],
       ["Neo-noir: notlara göre Point Blank (1967) ile başlar. Nedenler: Kennedy ve MLK suikastları, Vietnam, Watergate, feminist ve Siyahi hareketler; film yasalarının kalkması.", "a"],
-      ["Neo-noir farkları: taşra mekânı, Siyahi ana karakter, yoğun şiddet ve cinsellik, aile güvenilmez, kötülük derin; femme fatale güçlüdür, ehlileşmez, ölmez, kazanır.", "a"]
+      ["Neo-noir farkları: taşra mekânı, Siyahi ana karakter, yoğun şiddet ve cinsellik, aile güvenilmez, kötülük derin; femme fatale güçlüdür, ehlileşmez, ölmez, kazanır.", "a"],
+      ["İkinci defter: kara film, olayların suç çerçevesinde döndüğü film türüdür; suçun olmadığı bir kara film düşünülemez. Hasan Akbulut'un 'Türden Türselliğe' yazısı sınavda çıkacak diye işaretli.", "a"],
+      ["Ayırt edici özellikler (ikinci defter): ışık-gölgeye dayalı anlatım; femme fatale ve homme fatale karakterler; karanlık kentte geçer; dış ses anlatısı; flashback anlatısı; kent kumarhaneleri, köşkler, barlar, gazinolar gibi tekinsiz lüks mekânlar; karamsar bakış açısı.", "a"],
+      ["1950'lerin sonuna doğru popülerliğini yitirir. Savaş yıllarında ortaya çıktığı için Alman dışavurumculuğunun yansımaları vardır: abartılı (yapay) dekorları ve yoğun kontrastı, Nazilerden kaçan Yahudi yönetmenler Hollywood'a getirmiştir.", "a"],
+      ["Türü etkileyenler: (1) Alman dışavurumculuğu (biçimsel); (2) hard-boiled edebiyatı (içeriksel; halkın sevdiği bu edebiyat uyarlamalarla sinemaya aktarılır); (3) II. Dünya Savaşı (ruhsal).", "a"],
+      ["İlk kara film olarak Malta Şahini (The Maltese Falcon, 1941) gösterilir; kaynaklar onu klasik dönemin ilk büyük kara filmi sayar. Cinayet Sevgilim (Murder, My Sweet, 1944) erken bir örnektir.", "b"],
+      ["Karakterler: erkeklerin paraya ve kadına karşı zaafı görülür; tür savaş sonrası eril krizi yansıtır; kadın akıllı, zeki, erkeğin başını belaya sokabilecek tehlikeli bir femme fatale'dir.", "a"],
+      ["Muhafazakâr bir türdür: insan kötülükten yola çıkar ve 'kaçsan bile ilahi adalet seni bulur' mesajı verilir. Örnek: Postacı Kapıyı İki Defa Çalar.", "a"],
+      ["Neo-noir (ikinci defter): klasik kara filmin bitmesiyle yeni dönem başlar; Point Blank yeni dönemi başlatan film olarak gösterilir. Muhafazakârlıktan sıyrılır. Gündüz ışığında çekilir ama karanlık yine vardır. Siyahi toplulukların hak arayışı ve feminizm türü etkiler; açıkça gösterilen cinsellik ve şiddet sahneleri vardır.", "a"],
+      ["Klasikten sonraki 6 değişiklik: (1) mekân taşraya geçer, karanlık olaylar yalnızca kentte değil taşrada da olabilir; (2) ırk temsili: Siyahi karakterler ana karakter olur; (3) toplumsal cinsiyet: femme fatale daha güçlü ve acımasızdır, filmin sonunda kazanabilir; (4) cinsellik, şiddet ve aile: cinsellik ensest, taciz ve tecavüze döner, aile artık güvenilir bir kurum değildir; (5) kötülük derinleşir, herkes suç işleyebilecek potansiyele sahiptir; (6) film üretim yasası yürürlükten kalkar.", "a"],
+      ["Future noir / tech noir (melez alt tür): bilimkurgunun alt türüdür; kara film bilimkurgunun mekânıyla buluşur. Örnek: Matrix.", "b"],
+      ["Ek: Blade Runner (1982) bu melezin öncü örneği olarak anılır.", "c"],
+      ["Türk sinemasından kara film örneği olarak Gecelerin Ötesi (1960, Metin Erksan) verilir.", "b"]
+    ]],
+    ["Hafta 7 – Melodram", [
+      ["Sözcük melos (müzik) ve drama sözcüklerinden oluşur.", "b"],
+      ["Fransız İhtilali sonrasında, modernizmle birlikte ortaya çıkmıştır; modernizmin ve Aydınlanmanın krizlerinden doğmuştur.", "b"],
+      ["Alt ve orta sınıfın eğlencesi olarak çıkmıştır; burjuva ahlakını yaymak amacı taşır.", "a"],
+      ["Ailenin kutsallığını ve kadının yerinin ev olduğunu anlatır; kadının en ön planda olduğu türdür. Sonu hep iyi biter, iyiler iyilikleri yüzünden ödüllendirilir.", "a"],
+      ["Özellikler 1–4: tür aşk üzerine kuruludur ve bu aşk kadının tarafında gösterilir; olumsuzluklar mutlaka olmalı ve sonunda ortadan kalkar; acı yüceltilir (karakterler adeta acıdan zevk alır); ikili karşıtlıklar belirgindir (iyiler çok iyi, kötüler çok kötü; birey–toplum, kadın–erkek).", "a"],
+      ["Özellikler 5–8: tip karakterler (karakter gelişimine dair hikâye yok); birey ile toplum arasında gerilim (bireysel arzu – toplumsal kurallar; zengin kız–fakir oğlan karşıtlığı); muhafazakâr bir türdür; bütünleşme: sınıf atlamak kolaymış gibi gösterilir; melodram nevrotik bir türdür.", "a"],
+      ["Özellikler 9–14: duyguların sinemasıdır (aşk saplantı derecesinde, duygular abartılı, uzun sessizlik anlarında bile); tekrar (hep ilk durumu ister, baştaki duruma dönme arzusu); rastlantı (fantastik gelebilecek rastlantılar); müzik olmazsa olmazdır; değişmez mekân evdir ve sınıf çatışmasını anlatmak için de önemlidir; karakterler eylemsizdir, diyalog ön plandadır, çatışmalar dil ve konuşmayla çözülür.", "a"],
+      ["Paradokslar: çok güçlü, dirençli bir kadın vardır ama kadın eril bakış açısıyla yaratılmıştır; melodram gerici, geleneksel bir türdür (Aydınlanma döneminde çıkmıştır); zengin sınıf genellikle kötülükle ilişkilendirilir.", "a"],
+      ["Alt türler: maternal melodram / anne melodramları (annelik üzerinden kadını yücelten); savaş melodramları (aşkı kesintiye uğratan savaştır, bu yüzden savaş kötüdür); weepies (ağlamaklı, acıklı, aşırı duygusallığa yer veren, kadın imgeleriyle dolu filmler).", "a"],
+      ["Weepies, kaynaklarda 'women's pictures' ve 'tearjerkers' diye de anılan kadın melodramlarıdır.", "b"],
+      ["Yeşilçam'da melodram: notlara göre Muhsin Ertuğrul bu türü Türkiye'ye getirmiştir. Furya: kısa süreli gelip giden türler.", "a"],
+      ["Arabesk filmler: bizzat şarkıcının yer aldığı filmler; melodramın cinsiyet kodları sürer ama ana karakter kadın yerine erkektir; özellikle alt kültürlere hitap eder; genellikle mutsuz sonla biter.", "a"],
+      ["Erkek melodramları: Issız Adam (2008, Çağan Irmak) ve Zeki Demirkubuz filmleri.", "b"],
+      ["Ek: arabesk filmler Orhan Gencebay ile başlayan akım olarak anılır; maternal melodram örnekleri arasında Stella Dallas (1937) ve Mildred Pierce (1945) sayılır.", "c"]
     ]]
   ],
 
@@ -137,7 +179,7 @@ window.COURSES.turler = {
     ["Aksiyon kahramanı polis (1980)?", "Patlama, kovalamaca, esprili kahraman; buddy cop; Siyahiler sinemaya dahil olur (Eddie Murphy, Danny Glover). Die Hard (1988), Lethal Weapon (1987).", "a"],
     ["Criminalist polis (1990–2000)?", "Odak suçlunun zihni, genelde seri katil; profil ve adli kanıt; akıl hocası–çaylak formülü. Kuzuların Sessizliği (1991), S7ven (1995), Kopya Cinayetler, Kemik Koleksiyoncusu, Kızları Öp, Hannibal.", "a"],
     ["Film noir terimini kim ilk kullandı?", "Fransız eleştirmen Nino Frank (1946).", "b"],
-    ["Kara film tür mü, üslup mu?", "Tartışmalıdır. (Paul Schrader kara filmi tür değil üslup ve dönem olarak görür.)", "a"],
+    ["Kara film tür mü, üslup mu?", "Genel olarak tartışmalıdır (Paul Schrader üslup ve dönem olarak görür). İkinci defterde hoca anlatımı: 'olayların suç çerçevesinde döndüğü film türü'. Sınavda hocanın ifadesini kullan.", "a"],
     ["Kara filmin biçimsel uzlaşımları?", "Işık/gölge (düşük anahtar), femme fatale, şehir ve lüks mekânlar, dış ses, flashback, karamsar bakış (umut yok, kader hâkim).", "a"],
     ["Chiaroscuro nedir?", "Chiaro ışık, scuro gölge: ışık-gölge karşıtlığıyla aydınlatma. Alman dışavurumculuğundan alınmıştır.", "a"],
     ["Kara film neden ortaya çıktı?", "Almanya'dan kaçan yönetmenlerin getirdiği Alman dışavurumculuğu (Lang, Wilder, Siodmak, Preminger), hard boiled polisiye, II. Dünya Savaşı'nın ruhsal etkisi, eril kriz.", "a"],
@@ -148,7 +190,73 @@ window.COURSES.turler = {
     ["Neo-noir ne zaman başlar?", "Notlara göre 1967, Point Blank ile.", "a"],
     ["Neo-noir'ın yeniden dirilme nedenleri?", "Kennedy ve MLK suikastları, Vietnam, Watergate, feminist ve Siyahi hareketler; yoğun şiddet ve cinsellik; film yasalarının kalkması.", "a"],
     ["Neo-noir klasikten nasıl ayrılır?", "Taşra mekânı, Siyahi ana karakter, aile güvenilmez, kötülük daha derin (kilise bile kötü olabilir); femme fatale daha güçlüdür, ehlileşmez, ölmez, kazanır.", "a"],
-    ["Ek bilgi: neo-noir örnekleri?", "Chinatown (1974), Taxi Driver (1976), Body Heat (1981), Blade Runner (1982), Blue Velvet (1986), Basic Instinct (1992), Fargo (1996), L.A. Confidential (1997), Memento (2000), Drive (2011).", "c"]
+    ["Ek bilgi: neo-noir örnekleri?", "Chinatown (1974), Taxi Driver (1976), Body Heat (1981), Blade Runner (1982), Blue Velvet (1986), Basic Instinct (1992), Fargo (1996), L.A. Confidential (1997), Memento (2000), Drive (2011).", "c"],
+
+    ["Polisiyede olayı kimin gözünden izleriz?", "Polis ve dedektifin gözünden. Dedektif ne biliyorsa izleyici de onu bilir ve olayı çözmeye çalışır.", "a"],
+    ["Polisiyede bilgi nasıl verilir?", "Filmde azar azar verilir; izleyicinin bilgisi sınırlandırılır. Geçmişe dair merak, şu ana dair endişe ve sonunda şaşkınlık yaratılır.", "a"],
+    ["Klasik dedektif suçluyu nasıl yakalar?", "Zihinsel yolla, dilbazlıkla; filmin sonunda her türlü yakalar. Notta 'muhafazakâr bir tür' diye geçer. Sidekick ortak figürdür (Dr. Watson).", "a"],
+    ["Hard boiled dedektif ve ikinci defterdeki ayrıntılar?", "Çetin ceviz, ağzı bozuk sert dedektif (40'lı yıllar). Suç korkutucu bir unsurdur; dedektifin adalet anlayışı motivasyonu yoktur. Örnek: Malta Şahini, Cinayet Sevgilim.", "a"],
+    ["Hard boiled filmlerinde polis nasıl gösterilir?", "Beceriksiz ya da yozlaşmış. Film üretim yasası gereği film mutlu sonla biter.", "a"],
+    ["Kanuna sadık polis filmlerinde polis nasıldır?", "Son derece cesur ve güvenilirdir; hard boiled'ın aksine polisin itibarı geri alınır, polis asla yozlaştırılmaz (40'lı yıllar).", "a"],
+    ["Vigilante polis filmleri: tanım, şiddet ve örnek?", "İntikamcı (yasadışı yoldan intikam alan) polis; suçlular da çok şiddetli ve karşı güçte güçlüdür. 1968'de film üretim yasasının kalkmasıyla şiddet çok fazladır. Örnek: Kirli Harry (60–70'ler).", "a"],
+    ["Aksiyon kahramanı polis filmlerinde Siyahiler neden filme dahil edilir?", "80'lerde Amerika'da ırk tartışmaları ve Siyahilerin haklarının genişlemesi yüzünden; amaç Siyahi izleyiciyi de sinemalara çekmektir.", "a"],
+    ["Aksiyon kahramanı polis filmlerinde ortaklar nasıldır?", "Birbirine zıttır (siyah–beyaz, karakter olarak da; örn. Lethal Weapon). Ortak bir düşmana karşı savaşır, zıtlıklara rağmen dostluk geliştirirler.", "a"],
+    ["Aksiyon kahramanı polis filmlerinde beden ve suç?", "Erkek bedeninin yüceltildiği filmlerdir. Polis fedakâr, ideal karakterdir ve ufak suçlarla değil örgütlerin peşindedir.", "a"],
+    ["Criminalist filmlerinde ortaklar nasıl çalışır?", "Biri akıl hocası, diğeri çaylak; biri sahada çalışırken diğeri onu yönetir. Fiziksel kuvvetin gereksizliği ortaya konur; Siyahi ve kadın karakterler öne çıkar. Örnek: Seven, Kemik Koleksiyoncusu.", "a"],
+    ["Türk sinemasında polisiyenin gelişimi için notlarda hangi filmler sayılır?", "Zehir Kaçakçıları, İstanbul Canavarı, Kör Kuyu, İstanbul Macerası.", "a"],
+    ["Türk polisiyesinde önemli polis figürü ve güncel örnekler?", "Cüneyt Arkın önemli bir polis figürüdür. Notta hikâyenin her zaman mutlu sonla bittiği yazılı. Güncel örnekler: Ejder Kapanı ve Av Mevsimi (ikisi de 2010).", "a"],
+    ["Ejder Kapanı ve Av Mevsimi kimin filmi?", "Ejder Kapanı (2010): Uğur Yücel. Av Mevsimi (2010): Yavuz Turgul.", "b"],
+
+    ["Kara film nasıl tanımlanır (ikinci defter)?", "Olayların suç çerçevesinde döndüğü film türü; suçun olmadığı bir kara film düşünülemez. (İlk notta 'tür mü üslup mu tartışmalı' deniyor.)", "a"],
+    ["Kara filmin ayırt edici özellikleri (ikinci defter)?", "Işık-gölgeye dayalı anlatım; femme fatale ve homme fatale karakterler; karanlık kentte geçer; dış ses anlatısı; flashback anlatısı; kumarhane, köşk, bar, gazino gibi tekinsiz lüks mekânlar; karamsar bakış açısı.", "a"],
+    ["Homme fatale nedir?", "İkinci defterde femme fatale ile birlikte kara filmin karakter özelliği olarak sayılan 'ölümcül erkek' karşılığı.", "a"],
+    ["Kara film ne zaman popülerliğini yitirir?", "1950'lerin sonuna doğru.", "a"],
+    ["Kara filmde Alman dışavurumculuğu nasıl izlenir?", "Savaş yıllarında ortaya çıktığı için yansımaları vardır: abartılı (yapay) dekorlar ve yoğun kontrast; Nazilerden kaçan Yahudi yönetmenler Hollywood'a getirmiştir.", "a"],
+    ["Kara filmi etkileyen üç unsur?", "Alman dışavurumculuğu (biçimsel), hard-boiled edebiyatı (içeriksel, uyarlamalarla), II. Dünya Savaşı (ruhsal).", "a"],
+    ["Notlara göre ilk kara film hangisidir?", "Malta Şahini (The Maltese Falcon, 1941); kaynaklar 'ilk büyük kara film' der. Cinayet Sevgilim (Murder, My Sweet, 1944) erken bir örnektir.", "b"],
+    ["Kara filmde erkek ve kadın karakterler?", "Erkeklerin paraya ve kadına karşı zaafı görülür; tür savaş sonrası eril krizi yansıtır. Kadın akıllı, zeki ve erkeğin başını belaya sokabilecek tehlikeli bir femme fatale'dir.", "a"],
+    ["Kara film neden 'muhafazakâr' sayılır?", "İnsan kötülükten yola çıkar ve film 'kaçsan bile ilahi adalet seni bulur' mesajını verir. Örnek: Postacı Kapıyı İki Defa Çalar.", "a"],
+    ["Neo-noir muhafazakârlığa karşı nasıl bir değişim getirir (ikinci defter)?", "Muhafazakârlıktan sıyrılır. Klasik kara filmin bitmesiyle yeni dönem başlar; Point Blank yeni dönemi başlatan film olarak gösterilir.", "a"],
+    ["Neo-noir'da ışık nasıldır?", "İkinci defter: gündüz ışığında çekilir ama karanlık yine vardır. İlk notta ise ışık-gölge oyunlarının terk edildiği yazılı. İkisi aynı hocadan; sınavda hocanın ifadesini kullan.", "a"],
+    ["Neo-noir'ı hangi toplumsal hareketler etkiler?", "Siyahi toplulukların hak arayışı ve feminizm; ayrıca açıkça gösterilen cinsellik ve şiddet sahneleri görülür.", "a"],
+    ["Neo-noir'da klasikten sonraki 6 değişiklik?", "(1) Mekân taşraya geçer; (2) ırk temsili: Siyahi karakterler ana karakter; (3) toplumsal cinsiyet: femme fatale daha güçlü, acımasız, kazanabilir; (4) cinsellik, şiddet, aile: cinsellik ensest/taciz/tecavüze döner, aile güvenilmez; (5) kötülük derinleşir; (6) film üretim yasası kalkar.", "a"],
+    ["Neo-noir'da mekân taşraya geçince ne ifade edilir?", "Karanlık olayların yalnızca kentte değil taşrada da olabileceği.", "a"],
+    ["Neo-noir'da kötülüğün derinliği?", "Kötülük daha da derinleşir; herkes suç işleyebilecek potansiyele sahiptir.", "a"],
+    ["Future noir / tech noir nedir?", "Bilimkurgunun melez alt türü: kara film, bilimkurgunun mekânıyla buluşur. Örnek: Matrix.", "b"],
+    ["Türk sinemasında kara film örneği?", "Gecelerin Ötesi (1960, Metin Erksan).", "b"],
+    ["Hasan Akbulut'un 'Türden Türselliğe' yazısı neden önemli?", "İkinci defterde 'önemli, sınavda çıkacak' diye not edilmiş. Yazının tam adı 'Türden Türselliğe: Kuramlar Çerçevesinde Tür Sinemasına Bir Bakış' (Kilad dergisi, 2003).", "b"],
+    ["Ek bilgi: Postacı Kapıyı İki Defa Çalar?", "The Postman Always Rings Twice: 1946'da Tay Garnett'in kara film uyarlaması; 1981'de yeniden çekildi.", "c"],
+    ["Ek bilgi: tech noir'ın öncü örneği?", "Blade Runner (1982, Ridley Scott).", "c"],
+
+    ["Melodram sözcüğü nereden gelir?", "Melos (müzik) ve drama sözcüklerinden; kabaca 'müzikli oyun'. Müzik bu yüzden melodramın olmazsa olmazıdır.", "b"],
+    ["Melodram ne zaman ortaya çıkar?", "Fransız İhtilali sonrasında, modernizmle birlikte; modernizmin ve Aydınlanmanın krizlerinden doğar.", "b"],
+    ["Melodram hangi sınıfın eğlencesi olarak çıkmıştır? Amacı?", "Alt ve orta sınıfın eğlencesi olarak; burjuva ahlakını yaymak amacı taşır.", "a"],
+    ["Melodram neyi anlatır? Kim ön plandadır?", "Ailenin kutsallığını ve kadının yerinin ev olduğunu anlatır; kadının en ön planda olduğu türdür.", "a"],
+    ["Melodramın sonu nasıl biter?", "Hep iyi biter; iyiler iyilikleri yüzünden ödüllendirilir. (Arabesk filmlerde genellikle mutsuz son vardır.)", "a"],
+    ["Melodram kodu 1: aşk.", "Tür 'aşk' üzerine kuruludur ve bu aşk kadının tarafında gösterilir.", "a"],
+    ["Melodram kodu 2: olumsuzluk.", "Olumsuzluklar mutlaka olmalıdır ve sonunda ortadan kalkar.", "a"],
+    ["Melodram kodu 3: acının yüceltilmesi.", "Karakterler adeta acıdan zevk alır.", "a"],
+    ["Melodram kodu 4: ikili karşıtlıklar.", "İyi–kötü karşıtlığı çok belirgin: iyiler çok iyi, kötüler çok kötüdür. Birey–toplum ve kadın–erkek zıtlıkları da kullanılır.", "a"],
+    ["Melodram kodu 5: tip.", "Karakter gelişimine dair bir hikâye yoktur; karakterler tiptir.", "a"],
+    ["Melodram kodu 6: birey ve toplum.", "Bireysel arzu ile toplumsal kurallar arasındaki gerilim konu alınabilir. Tür muhafazakârdır; zengin kız–fakir oğlan karşıtlığı kullanılabilir.", "a"],
+    ["Melodram kodu 7: bütünleşme.", "Sınıf atlamak kolaymış gibi gösterilir.", "a"],
+    ["Melodram kodu 8: nevrotik tür.", "Notlara göre melodram nevrotik bir türdür ve arzuyla ilgilidir: arzu önce kışkırtılır ve beslenir. Satırın devamı okunamadı; ayrıntıyı hocadan teyit et.", "a"],
+    ["Melodram kodu 9: duyguların sineması.", "Aşk saplantı derecesindedir; duygular abartılıdır (uzun sessizlik anlarında bile); aşırılık ve abartı ön plandadır.", "a"],
+    ["Melodram kodu 10: tekrar.", "Sürekli bir şeyleri tekrar eder ve hep ilk durumu ister; baştaki duruma geri dönme arzusu vardır.", "a"],
+    ["Melodram kodu 11: rastlantı.", "Fantastik gelebilecek rastlantılar olur.", "a"],
+    ["Melodram kodu 12: müzik.", "Melodramın olmazsa olmazıdır; duyguları desteklemek için kullanılır.", "a"],
+    ["Melodram kodu 13: ev.", "Değişmez mekân evdir; sınıf çatışmasını anlatmak için de önemli bir mekândır.", "a"],
+    ["Melodram kodu 14: karakterlerin eylemsizliği.", "Karakterler eylemsizdir; diyalog ön plandadır, tür söze dayalıdır. Çatışmalar dil ve konuşmayla çözülür.", "a"],
+    ["Melodramın paradoksları?", "Çok güçlü, dirençli bir kadın vardır ama kadın eril bakış açısıyla yaratılmıştır; kadının öne çıktığı tür olmasına karşın gerici, geleneksel bir türdür; zengin sınıf genellikle kötülükle ilişkilendirilir.", "a"],
+    ["Maternal melodram / anne melodramları?", "Annelik üzerinden kadını yücelten melodramlardır.", "a"],
+    ["Savaş melodramları?", "Aşkı kesintiye uğratan şey savaştır; savaş aşkı kesintiye uğrattığı için kötüdür.", "a"],
+    ["Weepies?", "Ağlamaklı, acıklı, aşırı duygusallığa yer veren, kadın imgeleriyle dolu filmlerdir.", "b"],
+    ["Yeşilçam'da melodram: kim getirmiştir?", "Notlara göre Muhsin Ertuğrul bu türü Türkiye'ye getirmiştir.", "a"],
+    ["Furya nedir?", "Kısa süreli gelip giden türler.", "a"],
+    ["Arabesk filmler melodramdan nasıl ayrılır?", "Bizzat şarkıcının yer aldığı filmlerdir; melodramın cinsiyet kodları sürer ama ana karakter kadın yerine erkektir. Özellikle alt kültürlere hitap eder; genellikle mutsuz sonla biter.", "a"],
+    ["Erkek melodramı örnekleri?", "Issız Adam (2008, Çağan Irmak) ve Zeki Demirkubuz filmleri.", "b"],
+    ["Ek bilgi: maternal melodram örnekleri?", "Stella Dallas (1937) ve Mildred Pierce (1945).", "c"],
+    ["Ek bilgi: arabesk film akımı?", "Orhan Gencebay ile başlayan arabesk filmler; Batsın Bu Dünya (1975, Osman Seden) furyanın sembolü sayılır.", "c"]
   ],
 
   quiz: [
@@ -205,13 +313,65 @@ window.COURSES.turler = {
     ["Neo-noir'da femme fatale nasıldır?", "Daha güçlü ve acımasızdır; ehlileşmez, ölmez, kazanır", ["Her zaman cezalandırılır", "Masum bir kurbandır", "Hiç yer almaz"], "Klasik kara filmden temel farklardan biri.", "a"],
     ["Neo-noir'ın mekânı nedir (notlara göre)?", "Taşra", ["Lüks kumarhane ve villa", "Western kasabası", "Uzay gemisi"], "Klasik kara filmde şehir ve lüks mekânlardı.", "a"],
     ["Neo-noir'ın yeniden dirilme nedenlerinden hangisi notlarda yoktur?", "Sesin sinemaya gelmesi", ["Kennedy suikastı", "Vietnam Savaşı", "Watergate Skandalı"], "Notlar: Kennedy ve MLK suikastları, Vietnam, Watergate, feminist ve Siyahi hareketler.", "a"],
-    ["Kara filmde dış ses ve flashback hangi amaca hizmet eder?", "Hikâyeyi (çoğu zaman erkek ana karakterin) geçmişten ve içeriden anlatmaya", ["Filmi komediye çevirmeye", "Belgesel hissi vermeye", "Müziği azaltmaya"], "Uzlaşımlar: dış ses anlatısı, flashback, karamsar bakış.", "a"]
+    ["Kara filmde dış ses ve flashback hangi amaca hizmet eder?", "Hikâyeyi (çoğu zaman erkek ana karakterin) geçmişten ve içeriden anlatmaya", ["Filmi komediye çevirmeye", "Belgesel hissi vermeye", "Müziği azaltmaya"], "Uzlaşımlar: dış ses anlatısı, flashback, karamsar bakış.", "a"],
+
+    ["Polisiyede bilgi izleyiciye nasıl verilir?", "Azar azar; izleyicinin bilgisi sınırlandırılır", ["Baştan hepsi açıklanır", "İzleyici dedektiften çok daha fazlasını bilir", "Yalnızca dış ses anlatıcı her şeyi söyler"], "Dedektif ne biliyorsa izleyici de onu bilir; geçmişe dair merak, şu ana dair endişe ve sonunda şaşkınlık yaratılır.", "a"],
+    ["Hard boiled filmlerinde polis karakteri nasıl gösterilir?", "Beceriksiz ya da yozlaşmış", ["Son derece cesur ve güvenilir", "Kusursuz kahraman", "Hiç yer almaz"], "Ayrıca film üretim yasası gereği film mutlu sonla biter. Kanuna sadık polis filmlerinde ise polis asla yozlaştırılmaz.", "a"],
+    ["Polisin itibarının geri alındığı ve asla yozlaştırılmadığı alt tür hangisidir?", "Kanuna sadık polis (40'lı yıllar)", ["Hard boiled", "Vigilante", "Criminalist"], "Hard boiled'ın aksine polis son derece cesur ve güvenilirdir.", "a"],
+    ["Hard boiled dedektif için hangisi doğrudur?", "Ağzı bozuk sert dedektif; adalet anlayışı motivasyonu yoktur", ["Suçluyu dilbazlıkla ve zihinsel yolla yakalar", "Her zaman bir kurumun parçasıdır", "Adaleti her şeyin üstünde tutar"], "Suç korkutucu bir unsurdur. Örnek: Malta Şahini, Cinayet Sevgilim.", "a"],
+    ["Klasik dedektif filmlerinde dedektif suçluyu nasıl yakalar?", "Zihinsel yolla, dilbazlıkla", ["Silah ve kovalamacayla", "İntikam alarak", "Hiç yakalamaz"], "Sidekick (örn. Dr. Watson) ortak figürdür; notta tür muhafazakâr diye geçer.", "a"],
+    ["Vigilante polis filmlerinde şiddetin çok fazla olmasının nedeni (notlara göre) nedir?", "1968'de film üretim yasasının kalkması", ["Ses teknolojisinin gelişi", "II. Dünya Savaşı", "Hays Kodu'nun yürürlüğe girmesi"], "Suçlular da çok şiddetli ve karşı güçte güçlüdür. Örnek: Kirli Harry.", "a"],
+    ["Aksiyon kahramanı polis filmlerinde Siyahilerin dahil edilmesinin amacı (notlara göre) nedir?", "Siyahi izleyiciyi de sinemalara çekmek", ["Sansürü aşmak", "Mafyayı yüceltmek", "Western geleneğini sürdürmek"], "80'lerde Amerika'da ırk tartışmaları ve Siyahilerin haklarının genişlemesi dönemidir.", "a"],
+    ["Lethal Weapon örneğiyle anlatılan aksiyon polis ortaklığı nasıldır?", "Zıt özellikli ortaklar (siyah–beyaz); ortak düşmana karşı dostluk gelişir", ["Aynı özellikte, rekabet eden ortaklar", "Biri akıl hocası, diğeri çaylak", "Biri sahada, diğeri evden yönetir"], "Erkek bedeninin yüceltildiği filmlerdir; polis fedakâr, ideal karakterdir.", "a"],
+    ["Ortaklardan biri sahada çalışırken diğerinin onu yönettiği alt tür hangisidir?", "Criminalist polis", ["Aksiyon kahramanı polis", "Vigilante", "Kanuna sadık polis"], "Fiziksel kuvvetin gereksizliği vurgulanır. Örnek: Kemik Koleksiyoncusu.", "a"],
+    ["Notlarda Türk polisiyesinin gelişimi için hangi film sayılır?", "İstanbul Canavarı", ["Bitmeyen Balayı", "Sıkı Dostlar", "Kemik Koleksiyoncusu"], "Diğerleri: Zehir Kaçakçıları, Kör Kuyu, İstanbul Macerası.", "a"],
+    ["Ejder Kapanı (2010) filminin yönetmeni kimdir?", "Uğur Yücel", ["Yavuz Turgul", "Çağan Irmak", "Zeki Demirkubuz"], "Av Mevsimi (2010) ise Yavuz Turgul'un filmidir.", "b"],
+    ["Av Mevsimi (2010) filminin yönetmeni kimdir?", "Yavuz Turgul", ["Uğur Yücel", "Metin Erksan", "Çağan Irmak"], "Başrolde Şener Şen ve Cem Yılmaz vardır.", "b"],
+
+    ["İkinci defterde kara film nasıl tanımlanır?", "Olayların suç çerçevesinde döndüğü film türü; suçsuz kara film düşünülemez", ["Suçun isteğe bağlı olduğu tür", "Yalnızca western alt türü", "Gündüz ışığında geçen komedi"], "İlk notta tür mü üslup mu tartışması geçer; sınavda hocanın ifadesini kullan.", "a"],
+    ["Hangisi kara filmin özelliklerinden biri DEĞİLDİR?", "Kırsal / taşra mekânı", ["Dış ses anlatısı", "Flashback anlatısı", "Femme fatale"], "Kara film karanlık kentte, tekinsiz lüks mekânlarda geçer; taşra neo-noir'ın değişikliğidir.", "a"],
+    ["Kara film ne zaman popülerliğini yitirir (notlara göre)?", "1950'lerin sonuna doğru", ["1930'ların sonunda", "1970'lerde", "1990'larda"], "Klasik dönemin sonu: Touch of Evil (1958).", "a"],
+    ["Kara filmi içeriksel olarak etkileyen kaynak hangisidir?", "Hard-boiled edebiyatı (uyarlamalar)", ["Alman dışavurumculuğu", "Western romanları", "Melodram tiyatrosu"], "Alman dışavurumculuğu biçimsel, II. Dünya Savaşı ruhsal etkidir.", "a"],
+    ["Alman dışavurumculuğu kara filmi hangi bakımdan etkiledi?", "Biçimsel olarak", ["İçeriksel olarak", "Yalnızca müzik olarak", "Yalnızca oyunculuk olarak"], "Abartılı (yapay) dekorlar ve yoğun kontrast.", "a"],
+    ["Notlara göre kara filmde mekân nasıldır?", "Karanlık kent; kumarhane, köşk, bar, gazino gibi tekinsiz lüks mekânlar", ["Çöl ve uçsuz bucaksız manzara", "Aile evi", "Uzay gemisi"], "Taşra ise neo-noir'da öne çıkar.", "a"],
+    ["'Kaçsan bile ilahi adalet seni bulur' mesajı kara filmin neyini gösterir?", "Muhafazakâr bir tür olduğunu", ["Neo-noir olduğunu", "Gangsterin kazandığını", "Western olduğunu"], "Örnek: Postacı Kapıyı İki Defa Çalar. Neo-noir bu muhafazakârlıktan sıyrılır.", "a"],
+    ["Notlara göre ilk kara film olarak hangisi gösterilir?", "Malta Şahini (1941)", ["Bitmeyen Balayı (1958)", "Point Blank (1967)", "Chinatown (1974)"], "Kaynaklar onu klasik dönemin ilk büyük kara filmi sayar.", "b"],
+    ["İkinci defterde neo-noir için hangisi yazılıdır?", "Gündüz ışığında çekilir ama karanlık yine vardır", ["Tüm filmler siyah-beyazdır", "Mekân yalnızca lüks kenttir", "Femme fatale her zaman cezalandırılır"], "İlk notta ışık-gölge oyunlarının terk edildiği yazılı; iki ifade çelişir görünür.", "a"],
+    ["Neo-noir'da cinsellik temsilindeki değişiklik nedir (notlara göre)?", "Ensest, taciz ve tecavüze dönebilir", ["Hiç yer almaz", "Yalnızca evlilikle sınırlıdır", "Yasalarla yasaklanır"], "Aile artık güvenilir bir kurum değildir.", "a"],
+    ["Neo-noir'da aile temsili nasıldır?", "Aile güvenilir bir kurum değildir", ["Kutsal bir kurumdur", "Hiç yer almaz", "Yalnızca zengin aileler görülür"], "Kötülük derinleşmiştir; herkes suç işleyebilecek potansiyele sahiptir.", "a"],
+    ["Neo-noir'da film üretim yasasına ne olur?", "Yürürlükten kalkar", ["Sertleşir", "Yalnızca Avrupa'da kalkar", "Yeni bir yasayla yer değiştirir"], "Altı değişiklikten biridir; yoğun şiddet ve cinsellik buna bağlanır.", "a"],
+    ["Neo-noir'da femme fatale için hangisi doğrudur?", "Daha güçlü ve acımasızdır; filmin sonunda kazanabilir", ["Her zaman ölür", "Masum bir kurbandır", "Hiç yer almaz"], "Toplumsal cinsiyet rollerindeki değişikliktir.", "a"],
+    ["Future noir / tech noir nedir?", "Kara film ile bilimkurgunun birleştiği melez alt tür", ["Western'in müzikal versiyonu", "Gangster filminin komedisi", "Korku filminin alt türü"], "Örnek: Matrix.", "b"],
+    ["Türk sinemasından kara film örneği olarak verilen film hangisidir?", "Gecelerin Ötesi (1960, Metin Erksan)", ["Susuz Yaz", "Kovboy Ali", "Issız Adam"], "Notta Türk sinemasında kara film örneği olarak anılır.", "b"],
+    ["İkinci defterde 'önemli, sınavda çıkacak' diye not edilen yazı hangisidir?", "Hasan Akbulut – Türden Türselliğe", ["Schatz – Hollywood Genres", "Altman – Film/Genre", "Bordwell – Narration in the Fiction Film"], "Tam adı: Türden Türselliğe: Kuramlar Çerçevesinde Tür Sinemasına Bir Bakış (Kilad, 2003).", "b"],
+
+    ["Melodram sözcüğü hangi sözcüklerden oluşur?", "Melos (müzik) ve drama", ["Melez ve dramatik", "Melodi ve dramaturji", "Melankoli ve drama"], "Kabaca 'müzikli oyun'; müzik melodramın olmazsa olmazıdır.", "b"],
+    ["Melodram hangi olaydan sonra ortaya çıkmıştır?", "Fransız İhtilali", ["II. Dünya Savaşı", "Büyük Buhran", "Ses teknolojisinin gelişi"], "Modernizmle birlikte, modernizmin ve Aydınlanmanın krizlerinden doğmuştur.", "b"],
+    ["Notlara göre melodram hangi kesimin eğlencesi olarak ortaya çıkmıştır?", "Alt ve orta sınıf", ["Aristokrasi", "Sanayi patronları", "Üniversite öğrencileri"], "Burjuva ahlakını yaymak amacı taşır.", "a"],
+    ["Melodramda ön planda olan figür kimdir?", "Kadın", ["Yalnız kovboy", "Dedektif", "Gangster"], "Ailenin kutsallığını ve kadının yerinin ev olduğunu anlatır.", "a"],
+    ["Melodramın sonu genel kural olarak nasıl biter?", "İyi biter; iyiler iyilikleri yüzünden ödüllendirilir", ["Kahraman kasabadan ayrılır", "Suçlu cezalandırılır ama kahraman da ölür", "Açık uçlu biter"], "İstisna: arabesk filmlerde genellikle mutsuz son vardır.", "a"],
+    ["'Acının yüceltilmesi' ne demektir?", "Karakterler adeta acıdan zevk alır", ["Acı filmin sonunda cezalandırılır", "Acı yalnızca kötülerin payıdır", "Acı hiç gösterilmez"], "Melodram kodlarından biridir.", "a"],
+    ["Melodramda karakterler nasıldır?", "Tiptir; karakter gelişimine dair hikâye yoktur", ["Psikolojik olarak derinleşir", "Filmin sonunda tamamen değişir", "Yalnızca yıldızlardan oluşur"], "Melodram kodu 5.", "a"],
+    ["Melodramın değişmez mekânı hangisidir?", "Ev", ["Saloon", "Kumarhane", "Sokak"], "Sınıf çatışmasını anlatmak için de önemli bir mekândır.", "a"],
+    ["Melodram karakterleri için hangisi doğrudur?", "Eylemsizdir; diyalog ön plandadır, çatışma konuşmayla çözülür", ["Aksiyon ağırlıklıdır, çatışma silahla çözülür", "Hiç konuşmaz", "Yalnızca kovalamacayla ilerler"], "Tür söze dayalıdır.", "a"],
+    ["Hangisi melodramın 'olmazsa olmazı' olarak geçer?", "Müzik", ["Chiaroscuro", "Dış ses", "Silah"], "Duyguları desteklemek için kullanılır.", "a"],
+    ["Melodramda 'bütünleşme' neyi ifade eder?", "Sınıf atlamanın kolaymış gibi gösterilmesini", ["Kahramanın kasabadan ayrılmasını", "Polisin suçluyu yakalamasını", "Gangsterin yükselişini"], "Zengin kız–fakir oğlan karşıtlığı da kullanılabilir.", "a"],
+    ["Melodramda 'tekrar' özelliği neyi ifade eder?", "Hep ilk durumu isteme; baştaki duruma geri dönme arzusunu", ["Aynı filmin devam filmlerini", "Müziğin tekrarını", "Sınıf atlamayı"], "Melodram kodu 10.", "a"],
+    ["Hangisi melodramın paradokslarından biridir?", "Çok güçlü, dirençli bir kadın vardır ama kadın eril bakışla yaratılmıştır", ["İyiler her zaman cezalandırılır", "Hiç kadın karakter yoktur", "Kahraman her zaman yabancıdır"], "Ayrıca tür gerici, geleneksel bir türdür.", "a"],
+    ["Maternal melodram nedir?", "Annelik üzerinden kadını yücelten melodramdır", ["Savaşta geçen aşk filmidir", "Erkek bedenini yücelten filmdir", "Şarkıcının oynadığı filmdir"], "Anne melodramları olarak da anılır.", "a"],
+    ["Savaş melodramlarında savaş neden 'kötü' sayılır?", "Aşkı kesintiye uğrattığı için", ["Aileyi zenginleştirdiği için", "Müziği bozduğu için", "Kadınları işe soktuğu için"], "Savaş melodramlarında aşkı kesintiye uğratan şey savaştır.", "a"],
+    ["Weepies hangi filmlere denir?", "Ağlamaklı, acıklı, aşırı duygusallığa yer veren, kadın imgeleriyle dolu filmlere", ["Aksiyon ağırlıklı polis filmlerine", "Gündüz ışığında geçen kara filmlere", "Şarkıcının oynadığı filmlere"], "Kaynaklarda 'women's pictures' ve 'tearjerkers' diye de anılır.", "b"],
+    ["Notlara göre melodramı Türkiye'ye kim getirmiştir?", "Muhsin Ertuğrul", ["Yılmaz Güney", "Metin Erksan", "Lütfi Ö. Akad"], "Yeşilçam dönemi genelde 1950'lerden başlatılır; Ertuğrul daha erken dönemin ismidir.", "a"],
+    ["Furya nedir?", "Kısa süreli gelip giden türler", ["Uzun ömürlü tür", "Western alt türü", "Müzikli film"], "Notta arabesk filmlerden önce geçer.", "a"],
+    ["Arabesk filmler için hangisi doğrudur?", "Bizzat şarkıcının yer aldığı, ana karakteri erkek olan melodramlardır", ["Ana karakter her zaman kadındır ve son hep iyidir", "Yalnızca kara film alt türüdür", "Üst sınıfa hitap eder"], "Melodramın cinsiyet kodları sürer; özellikle alt kültürlere hitap eder.", "a"],
+    ["Arabesk filmlerin sonu genellikle nasıldır?", "Mutsuz", ["Her zaman mutlu", "Komik", "Hep açık uçlu"], "Melodramda genel kural iyi sondur; arabesk bu kuralın istisnasıdır.", "a"],
+    ["Notlarda 'erkek melodramı' örneği olarak hangisi verilir?", "Issız Adam (Çağan Irmak)", ["Baba", "Büyük Tren Soygunu", "Kovboy Ali"], "Zeki Demirkubuz filmleri de sayılır.", "b"]
   ],
 
   who: {
     title: "Hangi tür?",
     prompt: "Bu ifade hangi türe (ya da döneme) ait?",
-    opts: ["Western", "Gangster", "Polisiye", "Kara film", "Neo-noir"],
+    opts: ["Western", "Gangster", "Polisiye", "Kara film", "Neo-noir", "Melodram"],
     items: [
       ["Kahraman iki dünya arasında kalan yalnız adamdır; düzeni kurar, sonra kasabadan ayrılır.", "Western", "a"],
       ["Temel çatışma uygarlık ile vahşet (doğa) arasındadır.", "Western", "a"],
@@ -233,10 +393,26 @@ window.COURSES.turler = {
       ["Eril kriz: savaştan dönen erkeklerin özgürleşmiş kadınlar karşısındaki bunalımı.", "Kara film", "a"],
       ["Alman dışavurumculuğunun ve göçmen yönetmenlerin etkisi.", "Kara film", "a"],
       ["Mekân lüks kumarhaneler, villalar, barlar; umutsuz, kaderci bakış.", "Kara film", "a"],
-      ["Point Blank (1967) ile başladığı söylenir; ışık-gölge oyunları terk edilir.", "Neo-noir", "a"],
+      ["Point Blank (1967) ile başladığı söylenir; muhafazakârlıktan sıyrılır.", "Neo-noir", "a"],
       ["Femme fatale güçlüdür, ehlileşmez, ölmez; kadın kazanır.", "Neo-noir", "a"],
       ["Mekân taşraya döner; Siyahi ana karakter olabilir.", "Neo-noir", "a"],
-      ["Kennedy ve MLK suikastları, Vietnam ve Watergate sonrası dirilir; kilise bile kötü olabilir.", "Neo-noir", "a"]
+      ["Kennedy ve MLK suikastları, Vietnam ve Watergate sonrası dirilir; kilise bile kötü olabilir.", "Neo-noir", "a"],
+      ["Gündüz ışığında çekilir ama karanlık yine vardır.", "Neo-noir", "a"],
+      ["Cinsellik ensest, taciz ve tecavüze döner; aile güvenilir bir kurum değildir.", "Neo-noir", "a"],
+      ["Karanlık olaylar yalnızca kentte değil taşrada da olabilir; film üretim yasası kalkmıştır.", "Neo-noir", "a"],
+      ["'Kaçsan bile ilahi adalet seni bulur' mesajını veren muhafazakâr tür.", "Kara film", "a"],
+      ["Femme fatale ve homme fatale; kumarhane, köşk, bar ve gazino mekânları.", "Kara film", "a"],
+      ["Polisin itibarı geri alınır; polis asla yozlaştırılmaz, son derece cesur ve güvenilirdir.", "Polisiye", "a"],
+      ["Polis beceriksiz ya da yozlaşmıştır; ağzı bozuk sert dedektif.", "Polisiye", "a"],
+      ["Zıt (siyah–beyaz) ortaklar ortak düşmana karşı savaşır; erkek bedeni yüceltilir.", "Polisiye", "a"],
+      ["Aşk üzerine kuruludur; aşk kadının tarafında gösterilir; değişmez mekân evdir.", "Melodram", "a"],
+      ["Karakterler eylemsizdir; diyalog ön plandadır, çatışmalar konuşmayla çözülür.", "Melodram", "a"],
+      ["Acının yüceltilmesi: karakterler adeta acıdan zevk alır.", "Melodram", "a"],
+      ["Müzik olmazsa olmazdır; duygular abartılıdır.", "Melodram", "a"],
+      ["İyiler çok iyi, kötüler çok kötüdür; sonunda iyiler ödüllendirilir.", "Melodram", "a"],
+      ["Zengin kız–fakir oğlan karşıtlığı; sınıf atlamak kolaymış gibi gösterilir.", "Melodram", "a"],
+      ["Maternal (anne) melodramları, savaş melodramları, weepies.", "Melodram", "a"],
+      ["Arabesk filmler ve erkek melodramları (Issız Adam).", "Melodram", "a"]
     ]
   },
 
@@ -259,7 +435,9 @@ window.COURSES.turler = {
     ]},
     { t: "Klasik kara film ve neo-noir", h: ["Özellik", "Klasik kara film", "Neo-noir"], r: [
       ["Dönem", "II. Dünya Savaşı dönemi – 1958", "1967 (Point Blank) sonrası"],
-      ["Görsel stil", "Işık/gölge, chiaroscuro (Alman dışavurumculuğu)", "Işık-gölge oyunları terk edilir (hoca notu)"],
+      ["Görsel stil", "Işık/gölge, chiaroscuro (Alman dışavurumculuğu)", "İlk not: ışık-gölge oyunları terk edilir. İkinci defter: gündüz ışığında çekilir ama karanlık yine vardır"],
+      ["Muhafazakârlık", "Muhafazakâr tür: 'kaçsan bile ilahi adalet seni bulur'", "Muhafazakârlıktan sıyrılır"],
+      ["Hasan Akbulut notu", "—", "İkinci defterde 'önemli, sınavda çıkacak' yazılı kaynak: Türden Türselliğe"],
       ["Mekân", "Şehir, lüks mekânlar (kumarhane, villa, bar, gazino)", "Taşra"],
       ["Femme fatale", "Kötü temsil edilir, ehlileştirilir veya ölür", "Daha güçlü, acımasız; ehlileşmez, ölmez, kazanır"],
       ["Irk temsili", "Ana karakterler beyaz", "Siyahiler ana karakter olabilir"],
@@ -280,30 +458,79 @@ window.COURSES.turler = {
       ["Olgunlaşma (1950'ler)", "Kahramanın yalnızlığı ve ahlaki yükü", "High Noon (1952), Shane (1953)"],
       ["Revizyonist (1960'lardan sonra)", "Kahramanlık mitini ve Yerli Amerikalı temsilini sorgular", "The Wild Bunch (1969), Little Big Man (1970), Dances with Wolves (1990), Unforgiven (1992)"],
       ["Spagetti western", "İtalyan yapımı; kirli, çıkarcı kahraman; stilize şiddet", "Bir Avuç Dolar İçin (1964), İyi, Kötü ve Çirkin (1966), Bir Zamanlar Batıda (1968)"]
+    ]},
+    { t: "Polisiye alt türlerinde polis ve kahraman", h: ["Alt tür", "Polis / dedektif", "Öne çıkanlar", "Örnek"], r: [
+      ["Klasik dedektif", "Suçluyu zihinsel yolla, dilbazlıkla yakalar; sidekick (Dr. Watson)", "Her türlü yakalar; muhafazakâr tür", "Sherlock Holmes"],
+      ["Hard boiled (40'lar)", "Ağzı bozuk sert dedektif; adalet motivasyonu yok; polis beceriksiz ya da yozlaşmış", "Suç korkutucu; üretim yasası gereği mutlu son", "Malta Şahini, Cinayet Sevgilim"],
+      ["Kanuna sadık polis (40'lar)", "Son derece cesur ve güvenilir; itibarı geri alınır; asla yozlaşmaz", "Hard boiled'ın tersi", "Naked City (1948)"],
+      ["Vigilante (60–70'ler)", "İntikamcı, yasadışı yoldan intikam alan polis", "Suçlular çok şiddetli; 1968 sonrası şiddet fazla", "Kirli Harry"],
+      ["Aksiyon kahramanı (80'ler)", "Zıt (siyah–beyaz) ortaklar; fedakâr, ideal polis; örgütlerin peşinde", "Erkek bedeni yüceltilir; Siyahi izleyiciyi çekme amacı", "Lethal Weapon"],
+      ["Criminalist (90–2000)", "Akıl hocası ve çaylak; biri sahada, diğeri yönetir", "Fiziksel kuvvet gereksiz; Siyahi ve kadın karakterler öne çıkar", "Seven, Kemik Koleksiyoncusu"]
+    ]},
+    { t: "Neo-noir: klasikten sonraki 6 değişiklik", h: ["Alan", "Değişiklik"], r: [
+      ["1. Mekân", "Taşraya geçer; karanlık olaylar yalnızca kentte değil taşrada da olabilir"],
+      ["2. Irk temsili", "Siyahi karakterler ana karakter olabilir"],
+      ["3. Toplumsal cinsiyet", "Femme fatale daha güçlü ve acımasızdır, filmin sonunda kazanabilir"],
+      ["4. Cinsellik, şiddet, aile", "Cinsellik ensest, taciz ve tecavüze döner; aile güvenilir bir kurum değildir"],
+      ["5. Kötülüğün derinliği", "Kötülük derinleşir; herkes suç işleyebilecek potansiyele sahiptir"],
+      ["6. Film üretim yasası", "Yürürlükten kalkar"]
+    ]},
+    { t: "Melodramın 14 özelliği (kodlar)", h: ["No", "Özellik", "Kısaca"], r: [
+      ["1", "Aşk", "Tür aşk üzerine kuruludur; aşk kadının tarafında gösterilir"],
+      ["2", "Olumsuzluk", "Olumsuzluklar mutlaka olur, sonunda ortadan kalkar"],
+      ["3", "Acının yüceltilmesi", "Karakterler adeta acıdan zevk alır"],
+      ["4", "İkili karşıtlıklar", "İyi–kötü, birey–toplum, kadın–erkek"],
+      ["5", "Tip", "Karakter gelişimine dair hikâye yoktur"],
+      ["6", "Birey ve toplum", "Bireysel arzu ile toplumsal kurallar arasında gerilim; muhafazakâr tür; zengin kız–fakir oğlan"],
+      ["7", "Bütünleşme", "Sınıf atlamak kolaymış gibi gösterilir"],
+      ["8", "Nevrotik tür", "Arzu önce kışkırtılır ve beslenir (notun devamı okunamadı)"],
+      ["9", "Duyguların sineması", "Aşk saplantı derecesinde; abartı ve aşırılık ön planda"],
+      ["10", "Tekrar", "Hep ilk durumu ister; baştaki duruma geri dönme arzusu"],
+      ["11", "Rastlantı", "Fantastik gelebilecek rastlantılar olur"],
+      ["12", "Müzik", "Olmazsa olmaz; duyguları destekler"],
+      ["13", "Ev", "Değişmez mekân; sınıf çatışmasını anlatır"],
+      ["14", "Karakterlerin eylemsizliği", "Diyalog ön planda; çatışma konuşmayla çözülür"]
+    ]},
+    { t: "Melodram: alt türler ve Türk sineması", h: ["Başlık", "Özellik", "Not / örnek"], r: [
+      ["Maternal / anne melodramı", "Annelik üzerinden kadını yücelten", "Ek bilgi: Stella Dallas (1937), Mildred Pierce (1945)"],
+      ["Savaş melodramı", "Aşkı kesintiye uğratan şey savaştır; savaş kötüdür", "—"],
+      ["Weepies", "Ağlamaklı, acıklı, aşırı duygusal; kadın imgeleriyle dolu", "Kadın filmleri / tearjerker"],
+      ["Yeşilçam'da melodram", "Notlara göre Muhsin Ertuğrul türü Türkiye'ye getirmiştir", "Furya: kısa süreli gelip giden türler"],
+      ["Arabesk filmler", "Bizzat şarkıcının yer aldığı; ana karakter erkek; alt kültürlere hitap; genellikle mutsuz son", "Ek bilgi: Orhan Gencebay"],
+      ["Erkek melodramları", "Melodramın cinsiyet kodları erkeğe taşınır", "Issız Adam (2008, Çağan Irmak); Zeki Demirkubuz filmleri"]
     ]}
   ],
 
   timeline: [
+    ["1789 sonrası", "Fransız İhtilali; melodram modernizmle birlikte ortaya çıkar"],
     ["1903", "Büyük Tren Soygunu (ilk önemli western)"],
     ["1927", "Underworld (ilk gangster filmi sayılır); ses teknolojisi"],
     ["1931–1932", "Little Caesar, The Public Enemy (1931), Scarface (1932)"],
     ["1934", "Üretim (Hays) Kodu uygulanmaya başlar (1968'e kadar)"],
     ["1935", "G-Men (FBI ajanı kahraman)"],
     ["1939", "Stagecoach (John Ford)"],
-    ["1941", "The Maltese Falcon (hard boiled dedektif)"],
+    ["1941", "The Maltese Falcon / Malta Şahini (hard boiled dedektif; notlara göre ilk kara film)"],
+    ["1944", "Cinayet Sevgilim / Murder, My Sweet (erken kara film, hard boiled örnek)"],
     ["1946", "Nino Frank 'film noir' terimini kullanır; The Big Sleep"],
     ["1948", "The Naked City (kanuna sadık polis)"],
     ["1952–1953", "High Noon, Shane"],
     ["1954", "Yedi Samuray (Kurosawa)"],
     ["1958", "Touch of Evil / Bitmeyen Balayı (klasik kara filmin sonu)"],
+    ["1960", "Gecelerin Ötesi (Metin Erksan): notlarda Türk sinemasından kara film örneği"],
     ["1964–1966", "Bir Avuç Dolar İçin, İyi, Kötü ve Çirkin; Kovboy Ali (1966)"],
     ["1967", "Point Blank (neo-noir başlangıcı, notlara göre)"],
+    ["1968", "Hays Kodu sona erer; vigilante ve neo-noir filmlerinde şiddet artar"],
     ["1971", "Dirty Harry (vigilante)"],
     ["1972", "Baba; Super Fly"],
+    ["1982", "Blade Runner (tech noir'ın öncü örneği)"],
     ["1983", "Scarface (De Palma)"],
+    ["1987", "Lethal Weapon (buddy cop, aksiyon kahramanı polis)"],
     ["1988", "Die Hard (aksiyon kahramanı polis)"],
     ["1990–1991", "Sıkı Dostlar; Kuzuların Sessizliği; Boyz n the Hood"],
-    ["1995", "S7ven (criminalist)"]
+    ["1995", "S7ven (criminalist)"],
+    ["1999", "Matrix (notlarda future/tech noir örneği); Kemik Koleksiyoncusu"],
+    ["2008", "Issız Adam (Çağan Irmak; erkek melodramı örneği)"],
+    ["2010", "Ejder Kapanı (Uğur Yücel) ve Av Mevsimi (Yavuz Turgul)"]
   ],
 
   glossary: [
@@ -323,9 +550,20 @@ window.COURSES.turler = {
     ["Eril kriz", "Savaş dönüşü özgürleşmiş kadınlar karşısında erkeklerin yaşadığı kriz."],
     ["Dış ses anlatısı", "Karakterin ya da anlatıcının görüntü üstünden hikâyeyi anlatması."],
     ["Flashback", "Hikâyenin geçmişe dönerek anlatılması."],
-    ["Neo-noir", "1967 sonrası çağdaş kara film; klasik görsel kuralları terk eder."],
+    ["Neo-noir", "Klasik dönemden sonraki çağdaş kara film; notlara göre Point Blank (1967) ile başlar, muhafazakârlıktan sıyrılır. Işık konusunda iki not farklı (Uyarılar bölümüne bak)."],
     ["Hays Kodu", "1934–1968 arası Hollywood'un ahlaki üretim kuralları; filmler 'iyi' bitmek zorundaydı."],
-    ["Whodunit", "'Kim yaptı?' sorusunu kovalayan polisiye kurgusu."]
+    ["Whodunit", "'Kim yaptı?' sorusunu kovalayan polisiye kurgusu."],
+    ["Homme fatale", "Femme fatale ile birlikte anılan ölümcül erkek karakter (ikinci defter)."],
+    ["Kanuna sadık polis", "Polisin cesur, güvenilir ve yozlaşmaz gösterildiği 40'lı yılların alt türü."],
+    ["Future / tech noir", "Kara film ile bilimkurgunun melez alt türü (örn. Matrix)."],
+    ["Melodram", "Melos (müzik) + drama; aşk, acı ve aşırı duygu merkezli, kadının öne çıktığı tür."],
+    ["Maternal melodram", "Annelik üzerinden kadını yücelten melodram (anne melodramları)."],
+    ["Weepies", "Ağlamaklı, acıklı, aşırı duygusal, kadın imgeleriyle dolu melodramlar."],
+    ["Furya", "Kısa süreli gelip giden tür ya da akım."],
+    ["Arabesk film", "Bizzat şarkıcının yer aldığı, ana karakteri erkek olan melodram türevi."],
+    ["Erkek melodramı", "Melodramın cinsiyet kodlarının erkek karaktere taşındığı filmler (Issız Adam)."],
+    ["Tip karakter", "Gelişimi olmayan, işleviyle öne çıkan karakter (melodram kodu 5)."],
+    ["Karakterlerin eylemsizliği", "Melodramda karakterlerin eylemden çok konuşmayla çatışmayı çözmesi."]
   ],
 
   exam: [
@@ -337,13 +575,19 @@ window.COURSES.turler = {
     ["Kara filmin biçimsel özellikleri nelerdir?", "Işık/gölge (chiaroscuro), femme fatale, şehir ve lüks mekânlar, dış ses, flashback ve karamsar bakış.", "a", 1],
     ["Kara film neden ortaya çıkmıştır?", "Alman dışavurumculuğu ve göçmen yönetmenler, hard boiled polisiye etkisi, II. Dünya Savaşı'nın ruhsal etkileri ve eril kriz.", "a", 1],
     ["Eril kriz ve femme fatale ilişkisini açıklayın.", "Savaş döneminde kadınlar çalışarak özgürleşmiştir; dönen erkekler bunu tehdit olarak yaşar. Femme fatale bu kaygının sinemadaki kötü temsilidir: cinselliğiyle erkeği kullanan ve sonunda cezalandırılan kadın.", "a", 1],
-    ["Neo-noir'ın ortaya çıkış sebepleri ve klasik kara filmden farkları nelerdir?", "Kennedy ve MLK suikastları, Vietnam, Watergate, feminist ve Siyahi hareketler; film yasalarının kalkması. Farklar: ışık-gölge oyunlarının terki, taşra, Siyahi başkarakter, güçlü femme fatale (kazanır), yoğun şiddet ve cinsellik, derin kötülük. Başlangıç: Point Blank (1967); klasik dönemin sonu: Touch of Evil (1958).", "a", 1],
-    ["Western ve gangster türünü karşılaştırın.", "Western kırsal sınırda uygarlığın kuruluşunu anlatır, kahraman kanunu kurar; gangster kentte kanunu çiğnerken yükselir ve düşer. İkisi de bireyi ve şiddeti toplumsal düzenle ilişkilendiren düzen türleridir.", "a", 1]
+    ["Neo-noir'ın ortaya çıkış sebepleri ve klasik kara filmden farkları nelerdir?", "Kennedy ve MLK suikastları, Vietnam, Watergate, feminist ve Siyahi hareketler; film yasalarının kalkması. Farklar: ışık-gölge konusunda iki not (ilk not: ışık-gölge oyunları terk edilir; ikinci defter: gündüz ışığında çekilir ama karanlık yine vardır; hocanın ifadesini yaz), taşra, Siyahi başkarakter, güçlü femme fatale (kazanır), yoğun şiddet ve cinsellik, derin kötülük. Başlangıç: Point Blank (1967); klasik dönemin sonu: Touch of Evil (1958).", "a", 1],
+    ["Western ve gangster türünü karşılaştırın.", "Western kırsal sınırda uygarlığın kuruluşunu anlatır, kahraman kanunu kurar; gangster kentte kanunu çiğnerken yükselir ve düşer. İkisi de bireyi ve şiddeti toplumsal düzenle ilişkilendiren düzen türleridir.", "a", 1],
+    ["Melodramın ortaya çıkışını ve temel özelliklerini (kodlarını) açıklayın.", "Melos + drama; Fransız İhtilali sonrası, modernizmle ve Aydınlanmanın krizlerinden doğar; alt ve orta sınıfın eğlencesi, burjuva ahlakını yayar. Aile ve kadın merkezli, sonu iyi biter. Kodlar: aşk (kadın tarafından), olumsuzluğun ortadan kalkması, acının yüceltilmesi, ikili karşıtlıklar, tip karakter, birey–toplum gerilimi, bütünleşme, nevrotik yapı, duyguların sineması, tekrar, rastlantı, müzik, ev, karakterlerin eylemsizliği (diyalog ve söz).", "a", 0],
+    ["Melodramın paradokslarını ve alt türlerini anlatın.", "Paradokslar: çok güçlü, dirençli kadın ama eril bakışla yaratılmış; kadının öne çıktığı ama gerici, geleneksel tür; zengin sınıf genellikle kötülükle ilişkilendirilir. Alt türler: maternal (anne) melodramları, savaş melodramları, weepies. Türk sinemasında Yeşilçam, Muhsin Ertuğrul, furya, arabesk filmler (şarkıcı, erkek ana karakter, genellikle mutsuz son) ve erkek melodramları (Issız Adam, Demirkubuz).", "a", 0],
+    ["Polisiye alt türlerinde polisin ve kahramanın nasıl gösterildiğini karşılaştırın.", "Klasik dedektif zihinsel ve dilbaz, suçluyu yakalar (muhafazakâr). Hard boiled sert, adalet motivasyonu yok; polis beceriksiz ya da yozlaşmış. Kanuna sadık polis cesur, güvenilir, yozlaşmaz. Vigilante intikamcı, yasadışı; 1968 sonrası şiddet fazla. Aksiyon kahramanı zıt (siyah–beyaz) ortaklar, erkek bedeni yüceltilir, Siyahi izleyiciyi çekme amacı. Criminalist akıl hocası–çaylak, saha ve yönetim, fiziksel güç gereksiz.", "a", 0],
+    ["Kara filmi tanımlayın, ayırt edici özelliklerini ve onu etkileyenleri sayın.", "Olayların suç çerçevesinde döndüğü film türü. Özellikler: ışık-gölge, femme ve homme fatale, karanlık kent, dış ses, flashback, tekinsiz lüks mekânlar, karamsar bakış. Etkileyenler: Alman dışavurumculuğu (biçim), hard-boiled edebiyatı (içerik), II. Dünya Savaşı (ruhsal). Muhafazakâr tür (ilahi adalet), eril kriz, 1950'lerin sonunda popülerlik kaybı; ilk kara film olarak Malta Şahini (1941) gösterilir.", "a", 0],
+    ["Neo-noir'ın klasikten sonraki altı değişikliğini sayın.", "Mekân taşraya geçer; Siyahi karakterler ana karakter olur; femme fatale daha güçlü ve acımasız, kazanabilir; cinsellik ensest/taciz/tecavüze döner, aile güvenilir kurum olmaz; kötülük derinleşir, herkes suç işleyebilir; film üretim yasası kalkar. Ayrıca muhafazakârlıktan sıyrılır; Siyahi hak arayışı ve feminizm etkiler. Future/tech noir: kara film + bilimkurgu (Matrix). Türk örneği: Gecelerin Ötesi.", "a", 1]
   ],
 
   notes: [
     ["Kapsam", [
-      "Bu not hafta 1–6'yı kapsıyor. Melodram, komedi, müzikal, korku, bilimkurgu, fantastik, animasyon ve belgesel haftaları için not yok. Quiz'in hangi haftaları kapsadığını hocadan veya arkadaşlarından teyit et.",
+      "Bu not hafta 1–7'yi kapsıyor. Komedi, müzikal, korku, bilimkurgu, fantastik, animasyon ve belgesel haftaları için not yok. Quiz'in hangi haftaları kapsadığını hocadan veya arkadaşlarından teyit et.",
+      "İkinci öğrencinin el yazısı defteri (9 sayfa) eklendi: polisiye (5. hafta), kara film ve neo-noir (6. hafta), melodram (7. hafta). Her satır iki kaynaktan da geçmiyorsa 'Ders notu' etiketiyle, tek defterdeki bilgi olarak eklendi.",
       "Hocanın slaytlarında verdiği Türk sinemasından örnekler bu notlarda büyük ölçüde eksik; notun kendisi de 'hocanın örneklerini buraya ekle' diyor."
     ]],
     ["Düzeltmeler ve dışarıda bırakılanlar", [
@@ -353,10 +597,34 @@ window.COURSES.turler = {
       "Point Blank için notta geçen Türkçe ad ('Dönüşü Olmayan Yol') doğrulanamadı; sitede Point Blank olarak yazıldı.",
       "Bitmeyen Balayı: Touch of Evil (1958) filminin Türkçe adıdır, doğrulandı."
     ]],
+    ["İki not arasındaki çelişkiler", [
+      "Neo-noir ışığı: ilk notta 'ışık-gölge oyunları terk edilir', ikinci defterde 'gündüz ışığında çekilmiştir, fakat karanlık da yine vardır'. İkisi de sitede gösteriliyor. Sınavda hocanın slaytındaki ifadeyi yaz.",
+      "Kara film tür mü, üslup mu: ilk notta 'tartışmalı', ikinci defterde 'olayların suç çerçevesinde döndüğü film türüdür'. İkincisi hocanın tanımı gibi duruyor; ilkini genel bilgi olarak tut.",
+      "Criminalist alt türü: ilk notta seri katil ve psikolojik profil, ikinci defterde 'bilişim suçları'. Ancak ikinci defterde verilen örnekler (Seven, Kemik Koleksiyoncusu) seri katil filmleri; bu yüzden seri katil tanımı ana tanım olarak tutuldu, 'bilişim suçları' ifadesi Ek bilgi olarak işaretlendi.",
+      "Hard boiled ve polis: ikinci defterde hard boiled filmlerinde polis beceriksiz ya da yozlaşmıştır, kanuna sadık polis filmlerinde ise asla yozlaşmaz. İlk notla çelişmez, onu tamamlar.",
+      "Melodramın sonu: genel kural 'hep iyi biter' ama arabesk filmlerde genellikle mutsuz son vardır. Bu bir istisna olarak öğrenilmeli.",
+      "Melodramın 'aydınlanma' ifadesi: bir yerde Fransız İhtilali sonrası, başka yerde Aydınlanma döneminde ortaya çıktığı yazılı. İkisi birbirine yakın; yılı sorarsa hocanın verdiği tarihi yaz."
+    ]],
+    ["Okunamayan ya da doğrulanamayan kısımlar (ikinci defter)", [
+      "Melodram özellik 8 (nevrotik tür): satırın devamı (arzunun yasaklarla ilişkisi) okunamadı; sadece 'arzu önce kışkırtılır ve beslenir' kısmı alındı.",
+      "Melodram özellik 11 (rastlantı): satırın sonu ('acıyı ve aksiyonu ... için rastlantılardan yararlanılır') okunamadı; alınmadı.",
+      "Neo-noir değişiklik 1 ve 4: satırların bir kısmı okunamadı (kentlerin insanlar üzerindeki etkisi; ailede çocukların kimi öldürdüğü); yalnızca net okunan kısımlar alındı.",
+      "Türk polisiyesi sayfasında 'bir Türk polisi dünyaya ...' diye başlayan cümle ve 'yenilerden ... dizisi' satırı okunamadı; alınmadı.",
+      "Türk polisiye başlıkları (Zehir Kaçakçıları, İstanbul Canavarı, Kör Kuyu, İstanbul Macerası) notta yazıldığı gibi alındı; yıl ve yönetmenleri doğrulanamadı, bu yüzden verilmedi.",
+      "Cinayet Sevgilim: Türkçe adı notta böyle geçiyor; Murder, My Sweet (1944) ile eşleştirildi. Hocanın kullandığı Türkçe adı slaytta kontrol et."
+    ]],
+    ["Nüanslar", [
+      "Malta Şahini (1941) notta 'ilk kara film' diye geçer; kaynaklar onu klasik dönemin ilk büyük kara filmi sayar, Cinayet Sevgilim (1944) de erken örnektir. Hocanın ifadesini yaz.",
+      "Muhsin Ertuğrul'un melodramı Türkiye'ye getirdiği notta yazılı; Yeşilçam ise genelde 1950'lerden başlatılır ve melodram 60'lar ve 70'lerde yaygınlaşır. Sınavda Ertuğrul'u ve Yeşilçam'ı ayrı dönemler olarak düşün.",
+      "Klasik dedektif için notta 1903 ve Sherlock Holmes uyarlaması geçer; bazı kaynaklar daha erken kısa filmleri gösterebilir. Hocanın slayttaki yılını kullan.",
+      "'Nazilerden kaçan Yahudi yönetmenler' ifadesi notta böyle; göç eden yönetmenlerin hepsi Yahudi değildi. Hocanın cümlesini kullan.",
+      "'Türk polisiyesinde hikâye her zaman mutlu sonla biter' bir genellemedir; hocanın örnekleriyle birlikte öğren.",
+      "Hasan Akbulut'un 'Türden Türselliğe' yazısı (Kilad, 2003) ikinci defterde 'önemli, sınavda çıkacak' diye geçiyor. Yazının metni siteye alınmadı; PDF'ini gönderirsen özetlenebilir."
+    ]],
     ["Sınavda dikkat", [
       "Little Caesar'ın yılı kaynaklara göre 1930 ya da 1931 verilir (notta 1931). Hocanın slaytındaki yılı kullan.",
       "Neo-noir'ın başlangıcı ve ışık-gölgenin terk edildiği ifadesi hoca notudur. Kaynaklar 1958–1967 arasını 'geçiş dönemi' sayar ve birçok neo-noir ışık-gölgeyi sürdürür. Sınavda hocanın anlattığı biçimi yaz.",
-      "Ek bilgi olarak işaretli satırlar (Frankfurt Okulu, neo-noir örnek listesi) hocanın slaytlarıyla karşılaştırılmadan ezberlenmesin."
+      "Ek bilgi olarak işaretli satırlar (Frankfurt Okulu, neo-noir örnek listesi, Postacı Kapıyı İki Defa Çalar yılı, Blade Runner, maternal melodram örnekleri, arabesk ayrıntıları) hocanın slaytlarıyla karşılaştırılmadan ezberlenmesin."
     ]]
   ]
 };
